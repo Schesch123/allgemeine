@@ -1,0 +1,1125 @@
+# Verwendete Fragen
+
+Automatisch erzeugt mit `node tools/liste.js`. 1020 Fragen.
+
+## Level 1
+
+- L01-01 · Chemie · Warum rostet Edelstahl kaum, obwohl er größtenteils aus Eisen besteht? → Chrom bildet eine dichte, schützende Oxidschicht
+- L01-02 · Chemie · Welches Gas entsteht, wenn man Natron (Backpulver) mit Essig mischt? → Kohlenstoffdioxid
+- L01-03 · Physik · Warum sieht man bei einem Gewitter zuerst den Blitz und hört erst danach den Donner? → Licht breitet sich viel schneller aus als Schall
+- L01-04 · Physik · Eine Astronautin hat auf der Erde eine Masse von 60 kg. Wie groß ist ihre Masse auf dem Mond? → genau 60 kg
+- L01-05 · Natur · Warum färben sich viele Laubbäume im Herbst gelb und orange? → Chlorophyll wird abgebaut, gelbe Farbstoffe werden sichtbar
+- L01-06 · Natur · Welches dieser Tiere ist kein Insekt, sondern ein Spinnentier? → Zecke
+- L01-07 · Natur · Wozu dient der Höcker eines Dromedars vor allem? → Als Fettspeicher für magere Zeiten
+- L01-08 · Sport · Wie viele Spielerinnen oder Spieler einer Mannschaft stehen beim Hallenvolleyball gleichzeitig auf dem Feld? → 6
+- L01-09 · Sport · Was bedeutet beim Tennis der Spielstand „Einstand“? → Beide stehen im laufenden Spiel bei 40:40
+- L01-10 · Sport · Warum haben Golfbälle viele kleine Dellen, sogenannte Dimples? → Sie senken den Luftwiderstand und erhöhen die Flugweite
+- L01-11 · Motoren & Fahrzeuge · Welche Aufgabe hat die Zündkerze in einem Ottomotor? → Sie entzündet das verdichtete Gemisch mit einem Funken
+- L01-12 · Motoren & Fahrzeuge · Was bewirkt das ABS in einem Auto? → Es verhindert, dass die Räder beim Bremsen blockieren
+- L01-13 · Motoren & Fahrzeuge · Wozu dient das Differenzial (Ausgleichsgetriebe) an einer angetriebenen Achse? → Es lässt die Räder in Kurven unterschiedlich schnell drehen
+- L01-14 · Musik · Wie viele Tasten hat ein heute übliches Klavier? → 88
+- L01-15 · Musik · Was verlangt die Vortragsbezeichnung „Crescendo“? → allmählich lauter werden
+- L01-16 · Musik · Welche Besetzung hat ein klassisches Streichquartett? → Zwei Violinen, Bratsche und Violoncello
+- L01-17 · Geschichte & Politik · Welches Ereignis gilt als symbolischer Beginn der Französischen Revolution? → Der Sturm auf die Bastille 1789
+- L01-18 · Geschichte & Politik · Was bedeutet das Prinzip der Gewaltenteilung in einer Demokratie? → Gesetzgebung, Regierung und Gerichte sind getrennt
+- L01-19 · Geschichte & Politik · Was war der Hauptgrund für den Bau der Berliner Mauer im August 1961? → Die DDR wollte die Massenflucht ihrer Bürger stoppen
+- L01-20 · Wirtschaft & Finanzen · Was versteht man unter Inflation? → Einen anhaltenden Anstieg des allgemeinen Preisniveaus
+- L01-21 · Wirtschaft & Finanzen · Was passiert typischerweise mit den Kursen bereits ausgegebener Anleihen, wenn das Zinsniveau am Markt steigt? → Die Kurse der älteren Anleihen fallen
+- L01-22 · Wirtschaft & Finanzen · Was erwirbt man, wenn man eine Aktie kauft? → Einen Anteil am Grundkapital eines Unternehmens
+- L01-23 · Filme & Serien · Was bezeichnet man bei Filmen und Serien als „Cliffhanger“? → Ein offenes, spannendes Ende vor einer Fortsetzung
+- L01-24 · Filme & Serien · Wofür ist der Film „Der Jazzsänger“ aus dem Jahr 1927 filmgeschichtlich berühmt? → Für synchron gesprochene und gesungene Szenen
+- L01-25 · Technik & Computer · Was passiert mit den Daten im Arbeitsspeicher (RAM), wenn man den Computer ausschaltet? → Sie gehen verloren, weil der Speicher flüchtig ist
+- L01-26 · Technik & Computer · Wie viele verschiedene Werte kann ein einzelnes Byte darstellen? → 256
+- L01-27 · Technik & Computer · Was leistet eine HTTPS-Verbindung im Vergleich zu einfachem HTTP? → Die Daten werden verschlüsselt übertragen
+- L01-28 · Kunst, Literatur & Sprache · Wer schrieb „Faust. Der Tragödie erster Teil“? → Johann Wolfgang von Goethe
+- L01-29 · Kunst, Literatur & Sprache · Wie heißt die Maltechnik, bei der kleine Farbtupfer sich erst im Auge des Betrachters zu Mischfarben verbinden? → Pointillismus
+- L01-30 · Kunst, Literatur & Sprache · Was ist ein Anglizismus? → Ein aus dem Englischen übernommenes Wort
+
+## Level 2
+
+- L02-01 · Chemie · Warum hat reines Wasser einen pH-Wert von 7? → Es enthält gleich viele H₃O⁺- wie OH⁻-Ionen
+- L02-02 · Chemie · Warum reagieren Edelgase wie Neon und Argon kaum mit anderen Stoffen? → Ihre äußere Elektronenschale ist voll besetzt
+- L02-03 · Chemie · Womit lässt sich Kalk im Wasserkocher am besten lösen? → Mit einer Säure, etwa Zitronensäure
+- L02-04 · Physik · Warum ist ein Schiff aus Stahl schwimmfähig, obwohl Stahl viel dichter ist als Wasser? → Sein Rumpf verdrängt viel Wasser, weil er innen hohl ist
+- L02-05 · Physik · Warum kocht Wasser auf einem hohen Berg schon unter 100 °C? → Der Luftdruck ist dort niedriger
+- L02-06 · Physik · Warum hört sich die Sirene eines vorbeifahrenden Krankenwagens erst höher und dann tiefer an? → Wegen des Doppler-Effekts
+- L02-07 · Natur · Wie teilen Honigbienen ihren Stockgenossinnen mit, wo eine gute Futterquelle liegt? → Durch einen Tanz im Stock
+- L02-08 · Natur · Welche Farbe hat die Haut unter dem Fell eines Eisbären? → Schwarz
+- L02-09 · Sport · Wann steht ein Fußballspieler im Abseits? → Er ist bei der Ballabgabe näher an der Torlinie als Ball und vorletzter Gegner
+- L02-10 · Sport · Welche historische Strecke erinnert an den Ursprung des Marathonlaufs? → Ein Botenlauf von Marathon nach Athen
+- L02-11 · Motoren & Fahrzeuge · Was geschieht beim Viertaktmotor im dritten Takt, dem sogenannten Arbeitstakt? → Das gezündete Gemisch drückt den Kolben nach unten
+- L02-12 · Motoren & Fahrzeuge · Wozu dient ein Turbolader in einem Verbrennungsmotor? → Er presst mehr Luft in die Zylinder
+- L02-13 · Motoren & Fahrzeuge · Warum ist die Profiltiefe von Reifen bei Nässe so wichtig? → Die Rillen leiten Wasser unter dem Reifen ab
+- L02-14 · Musik · Wie viele Linien hat ein normales Notensystem? → 5
+- L02-15 · Musik · Was zeigt die Taktangabe 3/4 an, die etwa beim Walzer üblich ist? → Drei Viertelnoten pro Takt
+- L02-16 · Musik · Welches Instrument erzeugt seinen Ton, indem Hämmerchen auf Saiten schlagen? → Klavier
+- L02-17 · Geschichte & Politik · Welche Bedeutung hatte der Stein von Rosette für die Wissenschaft? → Mit ihm ließen sich die Hieroglyphen entziffern
+- L02-18 · Geschichte & Politik · Was bedeutet die Redewendung „den Rubikon überschreiten“? → Einen Schritt tun, der nicht mehr umkehrbar ist
+- L02-19 · Geschichte & Politik · Wodurch wurde die Reformation 1517 maßgeblich ausgelöst? → Durch Luthers Thesen gegen den Ablasshandel
+- L02-20 · Wirtschaft & Finanzen · Was passiert laut dem Gesetz von Angebot und Nachfrage meist, wenn die Nachfrage steigt, das Angebot aber gleich bleibt? → Der Preis steigt
+- L02-21 · Wirtschaft & Finanzen · Was misst das Bruttoinlandsprodukt (BIP)? → Den Wert aller im Inland erzeugten Waren und Leistungen
+- L02-22 · Wirtschaft & Finanzen · Was bewirkt der Zinseszinseffekt beim Sparen? → Auch die bisherigen Zinsen bringen wieder Zinsen
+- L02-23 · Filme & Serien · Wofür steht der „MacGuffin“, ein Begriff, den Alfred Hitchcock bekannt gemacht hat? → Ein Objekt, das die Handlung antreibt, selbst aber unwichtig ist
+- L02-24 · Filme & Serien · Welcher Film aus dem Jahr 1995 war der erste abendfüllende Spielfilm, der komplett am Computer animiert wurde? → Toy Story
+- L02-25 · Technik & Computer · Wofür steht die Abkürzung „WWW“? → World Wide Web
+- L02-26 · Technik & Computer · Woher hat die Funktechnik „Bluetooth“ ihren Namen? → Von einem dänischen Wikingerkönig
+- L02-27 · Technik & Computer · Warum funktioniert ein Smartphone-Touchscreen meist nicht mit normalen Handschuhen? → Er reagiert auf die elektrische Leitfähigkeit des Fingers
+- L02-28 · Kunst, Literatur & Sprache · Wer malte die „Mona Lisa“? → Leonardo da Vinci
+- L02-29 · Kunst, Literatur & Sprache · Was ist ein Palindrom? → Ein Wort, das vorwärts wie rückwärts gleich lautet
+- L02-30 · Kunst, Literatur & Sprache · Wer sammelte die „Kinder- und Hausmärchen“ mit Geschichten wie „Rotkäppchen“ und „Hänsel und Gretel“? → Die Brüder Grimm
+
+## Level 3
+
+- L03-01 · Chemie · Warum streut man im Winter Salz auf vereiste Straßen? → Salzwasser gefriert erst bei tieferen Temperaturen
+- L03-02 · Chemie · Aus welchem Element bestehen sowohl Diamant als auch Graphit? → Kohlenstoff
+- L03-03 · Chemie · Warum ist Kohlenstoffmonoxid (CO) für Menschen so gefährlich? → Es blockiert den Sauerstofftransport im Blut
+- L03-04 · Physik · Warum ist der Himmel bei Tag blau? → Blaues Licht wird an Luftteilchen stärker gestreut
+- L03-05 · Physik · Wofür ist ein Lichtjahr eine Maßeinheit? → Für eine Entfernung
+- L03-06 · Physik · Warum fühlt sich ein Metallgeländer bei gleicher Temperatur kälter an als ein Holzgeländer? → Metall leitet die Wärme schneller von der Hand ab
+- L03-07 · Natur · Was macht ein Igel im Winter? → Er hält Winterschlaf mit stark gesenkter Körpertemperatur
+- L03-08 · Natur · Wie viele Halswirbel hat eine Giraffe? → 7
+- L03-09 · Natur · Was ist das Besondere an der Fortpflanzung des Schnabeltiers? → Es ist ein Säugetier, das Eier legt
+- L03-10 · Sport · Wie viele Spielerinnen und Spieler einer Mannschaft stehen beim Handball gleichzeitig auf dem Feld? → 7, davon eine Person im Tor
+- L03-11 · Sport · In welche Richtung darf beim Rugby der Ball mit der Hand gepasst werden? → Nur seitlich oder nach hinten
+- L03-12 · Sport · Was bedeutet beim Golf ein „Birdie“? → Ein Schlag weniger als das Par eines Lochs
+- L03-13 · Motoren & Fahrzeuge · Welche Aufgabe hat die Kupplung in einem Auto mit Schaltgetriebe? → Sie trennt den Motor beim Schalten vom Getriebe
+- L03-14 · Motoren & Fahrzeuge · Was ist der „Patent-Motorwagen Nummer 1“ von Carl Benz aus dem Jahr 1886? → Ein dreirädriges Fahrzeug mit Benzinmotor
+- L03-15 · Musik · Welchen Ton gibt die Stimmgabel beim Kammerton an? → a
+- L03-16 · Musik · Welcher Komponist schrieb die Oper „Die Zauberflöte“? → Wolfgang Amadeus Mozart
+- L03-17 · Geschichte & Politik · Wer wurde im Jahr 800 in Rom zum Kaiser gekrönt? → Karl der Große
+- L03-18 · Geschichte & Politik · Welches Ereignis gilt als unmittelbarer Auslöser des Ersten Weltkriegs? → Das Attentat auf den österreichischen Thronfolger in Sarajevo
+- L03-19 · Geschichte & Politik · Wie viele Länder hat die Bundesrepublik Deutschland? → 16
+- L03-20 · Wirtschaft & Finanzen · Was versteht man unter einem Monopol? → Es gibt für ein Gut nur einen einzigen Anbieter
+- L03-21 · Wirtschaft & Finanzen · Wo hat die Europäische Zentralbank (EZB) ihren Sitz? → Frankfurt
+- L03-22 · Wirtschaft & Finanzen · Was ist eine Dividende? → Ein Gewinnanteil, den Aktionäre erhalten
+- L03-23 · Filme & Serien · Was zeigte der kurze Film der Brüder Lumière, bei dem das Publikum 1896 angeblich erschrocken zurückwich? → Einen Zug, der in einen Bahnhof einfährt
+- L03-24 · Filme & Serien · Was bedeutet es, wenn eine Figur im Film „die vierte Wand durchbricht“? → Sie spricht direkt zum Publikum
+- L03-25 · Technik & Computer · Was gibt die Taktfrequenz eines Prozessors, etwa 3 GHz, an? → Wie viele Arbeitstakte er pro Sekunde ausführt
+- L03-26 · Technik & Computer · Was ist „Phishing“? → Der Versuch, mit gefälschten Nachrichten an Zugangsdaten zu kommen
+- L03-27 · Technik & Computer · Wer gilt mit der Z3 von 1941 als Erbauer des ersten funktionsfähigen programmgesteuerten Computers? → Konrad Zuse
+- L03-28 · Kunst, Literatur & Sprache · Welcher Maler schnitt sich der Überlieferung nach einen Teil seines Ohres ab und malte berühmte Sonnenblumen-Bilder? → Vincent van Gogh
+- L03-29 · Kunst, Literatur & Sprache · Wie viele Zeilen hat ein klassisches Sonett? → 14
+- L03-30 · Kunst, Literatur & Sprache · In welchem Werk verwandelt sich Gregor Samsa eines Morgens in ein Ungeziefer? → Die Verwandlung von Franz Kafka
+
+## Level 4
+
+- L04-01 · Chemie · Was macht ein Katalysator bei einer chemischen Reaktion? → Er beschleunigt sie, ohne selbst verbraucht zu werden
+- L04-02 · Chemie · Welches chemische Symbol hat Gold? → Au
+- L04-03 · Chemie · Was passiert bei einer Neutralisation, wenn man eine Säure mit einer Lauge mischt? → Es entstehen Wasser und ein Salz
+- L04-04 · Physik · Warum gleitet ein Schlittschuh gut über das Eis? → Auf dem Eis liegt eine dünne, flüssigkeitsähnliche Schicht
+- L04-05 · Physik · Was besagt das dritte newtonsche Gesetz, das Prinzip von Actio und Reactio? → Jede Kraft erzeugt eine gleich große Gegenkraft
+- L04-06 · Physik · Warum kann man im Weltraum keine Explosion hören? → Schall braucht ein Medium wie Luft
+- L04-07 · Natur · Woran kann man das Alter eines gefällten Baumes ablesen? → An der Zahl der Jahresringe
+- L04-08 · Natur · Warum sind Flamingos rosa? → Durch Farbstoffe in ihrer Nahrung
+- L04-09 · Natur · Welche Tiere bauen Korallenriffe? → Winzige Nesseltiere, sogenannte Polypen
+- L04-10 · Sport · Wie hoch hängt ein Basketballkorb nach den offiziellen Regeln? → 3,05 Meter
+- L04-11 · Sport · Welche Disziplinen kombiniert der Biathlon? → Skilanglauf und Schießen
+- L04-12 · Sport · In welcher Reihenfolge werden beim Triathlon die Teildisziplinen absolviert? → Schwimmen, Radfahren, Laufen
+- L04-13 · Motoren & Fahrzeuge · Wofür steht die Abkürzung ESP im Auto? → Elektronisches Stabilitätsprogramm
+- L04-14 · Motoren & Fahrzeuge · Welche Aufgabe hat der Katalysator im Abgassystem eines Autos? → Er wandelt giftige Abgase in harmlosere Stoffe um
+- L04-15 · Motoren & Fahrzeuge · Was ist der Unterschied zwischen einem Pedelec und einem Fahrrad ohne Motor? → Ein Motor unterstützt das Treten, meist bis 25 km/h
+- L04-16 · Musik · Welcher Komponist schrieb die Sinfonie, deren Schlusschor „Ode an die Freude“ heute Europahymne ist? → Ludwig van Beethoven
+- L04-17 · Musik · Was ist eine Fuge? → Ein Stück, in dem Stimmen nacheinander ein Thema aufgreifen
+- L04-18 · Musik · Was ist das Besondere am Theremin? → Man spielt es, ohne es zu berühren
+- L04-19 · Geschichte & Politik · Was regelte der Westfälische Frieden von 1648? → Das Ende des Dreißigjährigen Kriegs
+- L04-20 · Geschichte & Politik · Wofür steht die Abkürzung NATO? → Nordatlantikvertrags-Organisation
+- L04-21 · Wirtschaft & Finanzen · Was ist eine Rezession? → Ein Rückgang der Wirtschaftsleistung
+- L04-22 · Wirtschaft & Finanzen · Warum gilt es als sinnvoll, Geldanlagen auf viele verschiedene Wertpapiere zu verteilen? → Verluste einzelner Anlagen fallen weniger ins Gewicht
+- L04-23 · Filme & Serien · In welcher Stadt wird jedes Jahr die „Goldene Palme“ als Hauptpreis eines Filmfestivals vergeben? → Cannes
+- L04-24 · Filme & Serien · Was ist eine „Sitcom“? → Eine Comedyserie mit festen Figuren und Schauplätzen
+- L04-25 · Technik & Computer · Was ist der Hauptunterschied zwischen einer SSD und einer klassischen Festplatte (HDD)? → Die SSD speichert in Chips, ohne bewegliche Teile
+- L04-26 · Technik & Computer · Wofür steht „Open Source“ bei Software? → Der Quellcode ist öffentlich einsehbar und darf verändert werden
+- L04-27 · Technik & Computer · Wozu dient bei einem Online-Konto die Zwei-Faktor-Authentifizierung? → Ein gestohlenes Passwort reicht allein nicht zum Anmelden
+- L04-28 · Kunst, Literatur & Sprache · Welcher Kunststil verdankt seinen Namen einem Bild von Claude Monet? → Impressionismus
+- L04-29 · Kunst, Literatur & Sprache · Was ist eine Metapher? → Ein bildhafter Ausdruck ohne „wie“, etwa „Löwenherz“
+- L04-30 · Kunst, Literatur & Sprache · Wer schrieb das Drama „Romeo und Julia“? → William Shakespeare
+
+## Level 5
+
+- L05-01 · Chemie · Was haben die Isotope eines chemischen Elements gemeinsam? → Die gleiche Zahl an Protonen im Kern
+- L05-02 · Chemie · Welches Gas macht etwa 78 Prozent der Luft aus? → Stickstoff
+- L05-03 · Chemie · Warum lösen sich Öl und Wasser nicht ineinander? → Wasser ist polar, Öl ist unpolar
+- L05-04 · Physik · Wie entsteht ein Regenbogen? → Sonnenlicht wird in Regentropfen gebrochen und in Farben zerlegt
+- L05-05 · Physik · Bei welcher Temperatur liegt der absolute Nullpunkt? → bei −273,15 °C
+- L05-06 · Physik · Warum kann ein Vogel gefahrlos auf einer Hochspannungsleitung sitzen? → Zwischen seinen Füßen besteht kaum ein Spannungsunterschied
+- L05-07 · Natur · Warum wandern viele Zugvögel im Herbst nach Süden? → Im Winter finden sie hier zu wenig Nahrung
+- L05-08 · Natur · Wie viele Herzen hat ein Oktopus? → 3
+- L05-09 · Natur · Warum leben Wale im Wasser, gehören aber trotzdem zu den Säugetieren? → Sie atmen Luft und säugen ihre Jungen
+- L05-10 · Sport · Was ist beim Tennis ein „Doppelfehler“? → Beide Aufschlagversuche gehen ins Aus oder ins Netz
+- L05-11 · Sport · Wofür stehen die fünf Ringe der Olympischen Flagge? → Für fünf Kontinente, die sich verbinden
+- L05-12 · Sport · Was ist beim Hochsprung der „Fosbury-Flop“? → Eine Technik, bei der man rückwärts über die Latte springt
+- L05-13 · Motoren & Fahrzeuge · Wie viel Kilowatt entspricht ungefähr ein PS? → 0,74 kW
+- L05-14 · Motoren & Fahrzeuge · Wer entwickelte den Motor, der ohne Zündkerze arbeitet und nach ihm benannt ist? → Rudolf Diesel
+- L05-15 · Motoren & Fahrzeuge · Wie gewinnt ein Elektroauto beim Bremsen Energie zurück? → Der Motor arbeitet als Generator und lädt den Akku
+- L05-16 · Musik · Wie viele Halbtonschritte umfasst eine Oktave? → 12
+- L05-17 · Musik · Welcher Musikstil entstand in den 1970er-Jahren in der New Yorker Bronx, unter anderem mit DJs, MCs und Breakdance? → Hip-Hop
+- L05-18 · Musik · Welche Stimmlage ist die höchste Männerstimme im klassischen Chor? → Tenor
+- L05-19 · Geschichte & Politik · Welcher Vertrag beendete 1919 formal den Ersten Weltkrieg für Deutschland? → Der Versailler Vertrag
+- L05-20 · Geschichte & Politik · Was geschah am 9. November 1989 in Berlin? → Die Mauer wurde geöffnet
+- L05-21 · Geschichte & Politik · Wer wählt in Deutschland die Bundeskanzlerin oder den Bundeskanzler? → Der Bundestag
+- L05-22 · Wirtschaft & Finanzen · Was bedeutet Deflation? → Ein anhaltendes Sinken des allgemeinen Preisniveaus
+- L05-23 · Wirtschaft & Finanzen · Was beschreibt die „unsichtbare Hand“ des Ökonomen Adam Smith? → Eigennutz vieler führt über den Markt zum Gemeinwohl
+- L05-24 · Wirtschaft & Finanzen · In welchem Jahr kamen Euro-Banknoten und -Münzen in Deutschland als Bargeld in Umlauf? → 2002
+- L05-25 · Filme & Serien · Welcher Stummfilm von Fritz Lang aus dem Jahr 1927 zeigt eine futuristische Großstadt mit einem Maschinenmenschen? → Metropolis
+- L05-26 · Filme & Serien · Was macht ein Foley-Künstler beim Film? → Er erzeugt Alltagsgeräusche wie Schritte passend zum Bild neu
+- L05-27 · Technik & Computer · Wofür steht „CPU“ in einem Computer? → Die zentrale Recheneinheit
+- L05-28 · Technik & Computer · Was ist ein Algorithmus? → Eine eindeutige Abfolge von Schritten zur Lösung einer Aufgabe
+- L05-29 · Kunst, Literatur & Sprache · Wo befindet sich das berühmte Deckenfresko von Michelangelo mit der „Erschaffung Adams“? → In der Sixtinischen Kapelle
+- L05-30 · Kunst, Literatur & Sprache · Wofür steht das „Eszett“ (ß) in der deutschen Rechtschreibung? → Für ein scharfes s nach langem Vokal oder Doppellaut
+
+## Level 6
+
+- L06-01 · Chemie · Was ist „Trockeneis“? → Gefrorenes Kohlenstoffdioxid
+- L06-02 · Chemie · Aus welchen Metallen besteht die Legierung Bronze hauptsächlich? → Kupfer und Zinn
+- L06-03 · Physik · Warum wird eine Pirouette schneller, wenn die Eiskunstläuferin die Arme an den Körper zieht? → Weil der Drehimpuls erhalten bleibt
+- L06-04 · Physik · Welches Prinzip nutzt eine Thermoskanne vor allem, um Getränke warm zu halten? → Ein Vakuum zwischen zwei Wänden verhindert Wärmeleitung
+- L06-05 · Natur · Welche Aufgabe haben die Mitochondrien in einer Zelle? → Sie gewinnen Energie aus Nährstoffen
+- L06-06 · Natur · Welcher ist der größte Knochen im menschlichen Körper? → Der Oberschenkelknochen
+- L06-07 · Natur · Was unterscheidet Pilze von Pflanzen? → Pilze betreiben keine Fotosynthese
+- L06-08 · Sport · Wie weit ist beim Fußball der Elfmeterpunkt von der Torlinie entfernt? → 11 Meter
+- L06-09 · Sport · In welcher Reihenfolge werden die Lagen beim Lagenschwimmen eines Einzelschwimmers absolviert? → Schmetterling, Rücken, Brust, Freistil
+- L06-10 · Sport · Was bedeutet im Schach die „Rochade“? → König und Turm werden in einem Zug versetzt
+- L06-11 · Motoren & Fahrzeuge · Welche Aufgabe hat die Lichtmaschine in einem Auto mit Verbrennungsmotor? → Sie erzeugt Strom und lädt die Batterie
+- L06-12 · Motoren & Fahrzeuge · Warum haben Rennwagen oft große Heckflügel? → Sie drücken das Auto auf die Straße
+- L06-13 · Motoren & Fahrzeuge · Mit welcher Erfindung senkte Henry Ford ab 1913 die Herstellungskosten seines Model T drastisch? → Mit dem Fließband
+- L06-14 · Musik · Welcher Notenschlüssel heißt auch G-Schlüssel? → Der Violinschlüssel
+- L06-15 · Musik · Welcher Komponist schrieb „Die vier Jahreszeiten“? → Antonio Vivaldi
+- L06-16 · Musik · Aus welchem Land stammt der Tango ursprünglich? → Argentinien und Uruguay
+- L06-17 · Geschichte & Politik · Welches Dokument von 1215 schränkte erstmals die Macht des englischen Königs ein? → Die Magna Carta
+- L06-18 · Geschichte & Politik · Was war der Marshallplan? → Ein US-Hilfsprogramm für den Wiederaufbau Europas
+- L06-19 · Geschichte & Politik · Welche Stadt war von 1949 bis 1990 Regierungssitz der Bundesrepublik Deutschland? → Bonn
+- L06-20 · Wirtschaft & Finanzen · Was bewirkt es in der Regel, wenn eine Zentralbank den Leitzins anhebt? → Kredite werden teurer, die Inflation soll sinken
+- L06-21 · Wirtschaft & Finanzen · Was ist ein Kartell? → Eine Absprache von Firmen über Preise oder Märkte
+- L06-22 · Wirtschaft & Finanzen · Was versteht man unter Opportunitätskosten? → Der entgangene Nutzen der besten nicht gewählten Alternative
+- L06-23 · Filme & Serien · Welche Filmtechnik wurde durch „Matrix“ (1999) berühmt, bei der die Kamera scheinbar um eine eingefrorene Szene fährt? → Bullet Time
+- L06-24 · Filme & Serien · Was bezeichnet man bei einer Serie als „Spin-off“? → Eine neue Serie um eine Figur einer bestehenden Serie
+- L06-25 · Technik & Computer · Warum rechnen Computer intern mit nur zwei Ziffern, 0 und 1? → Zwei Zustände lassen sich elektrisch sicher unterscheiden
+- L06-26 · Technik & Computer · Was ist ein „Trojaner“ in der IT? → Schadsoftware, die sich als nützliches Programm tarnt
+- L06-27 · Technik & Computer · Wie bestimmt ein GPS-Empfänger seine Position? → Er misst die Laufzeit von Signalen mehrerer Satelliten
+- L06-28 · Kunst, Literatur & Sprache · Welches Gemälde von Pablo Picasso aus dem Jahr 1937 zeigt die Schrecken eines Luftangriffs im Spanischen Bürgerkrieg? → Guernica
+- L06-29 · Kunst, Literatur & Sprache · Was beschreibt eine Alliteration? → Mehrere Wörter beginnen mit dem gleichen Laut
+- L06-30 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Momo“ über graue Herren, die den Menschen die Zeit stehlen? → Michael Ende
+
+## Level 7
+
+- L07-01 · Chemie · Warum laufen Gegenstände aus Silber mit der Zeit dunkel an? → Sie reagieren mit Schwefelverbindungen aus der Luft
+- L07-02 · Chemie · Welches Verfahren wird genutzt, um Alkohol aus vergorener Maische anzureichern? → Destillation
+- L07-03 · Chemie · Was ist Ozon? → Ein Molekül aus drei Sauerstoffatomen
+- L07-04 · Physik · Wie hoch ist ungefähr die Lichtgeschwindigkeit im Vakuum? → 300.000 Kilometer pro Sekunde
+- L07-05 · Physik · Warum sieht ein Strohhalm in einem Wasserglas geknickt aus? → Licht wird beim Übergang von Wasser in Luft gebrochen
+- L07-06 · Physik · Was beschreibt das ohmsche Gesetz? → Den Zusammenhang von Spannung, Strom und Widerstand
+- L07-07 · Natur · Was geschieht bei der Fotosynthese? → Pflanzen bilden aus CO₂ und Wasser mit Licht Zucker
+- L07-08 · Natur · Welcher heimische Nadelbaum verliert im Herbst seine Nadeln? → Die Lärche
+- L07-09 · Sport · Welche drei Waffen gibt es im olympischen Fechten? → Florett, Degen und Säbel
+- L07-10 · Sport · Was bedeutet beim Bowling ein „Strike“? → Alle zehn Pins fallen mit dem ersten Wurf
+- L07-11 · Motoren & Fahrzeuge · Wofür steht die Oktanzahl beim Benzin? → Für die Klopffestigkeit des Kraftstoffs
+- L07-12 · Motoren & Fahrzeuge · Warum hat ein Hubschrauber mit einem Hauptrotor meist zusätzlich einen kleinen Heckrotor? → Er verhindert, dass sich der Rumpf mitdreht
+- L07-13 · Motoren & Fahrzeuge · Was bedeutet der Begriff „Spurweite“ bei der Eisenbahn? → Den Abstand zwischen den Innenkanten der Schienen
+- L07-14 · Musik · Was bedeutet die Tempoangabe „Allegro“? → Schnell und lebhaft
+- L07-15 · Musik · Welches Instrument gehört trotz seines Metallkörpers zu den Holzblasinstrumenten? → Das Saxofon
+- L07-16 · Musik · Aus welchem Land stammt der Reggae? → Jamaika
+- L07-17 · Geschichte & Politik · Wer veröffentlichte 1517 die 95 Thesen – und in welcher Stadt hängte er sie der Überlieferung nach an eine Kirchentür? → Martin Luther in Wittenberg
+- L07-18 · Geschichte & Politik · Welches Ereignis wird am 3. Oktober als Tag der Deutschen Einheit gefeiert? → Der Beitritt der DDR zur Bundesrepublik 1990
+- L07-19 · Geschichte & Politik · Welche fünf Staaten sind ständige Mitglieder im UN-Sicherheitsrat mit Vetorecht? → USA, Russland, China, Großbritannien, Frankreich
+- L07-20 · Wirtschaft & Finanzen · Was ist ein ETF? → Ein börsengehandelter Fonds, der meist einen Index abbildet
+- L07-21 · Wirtschaft & Finanzen · Welche Rechtsform hat in Deutschland ein Mindeststammkapital von 25.000 Euro? → Die GmbH
+- L07-22 · Wirtschaft & Finanzen · Was beschreibt der Begriff „Bärenmarkt“ an der Börse? → Eine längere Phase fallender Kurse
+- L07-23 · Filme & Serien · Welcher Film von Steven Spielberg aus dem Jahr 1975 gilt als einer der ersten großen Sommer-Blockbuster? → Der weiße Hai
+- L07-24 · Filme & Serien · Was ist eine „Pilotfolge“ bei einer Fernsehserie? → Die erste Folge, mit der eine Serie getestet wird
+- L07-25 · Technik & Computer · Was ist die Aufgabe eines Routers im Heimnetz? → Er verbindet das Heimnetz mit dem Internet und verteilt Daten
+- L07-26 · Technik & Computer · Wofür steht die Abkürzung „URL“ bei einer Internetadresse? → Uniform Resource Locator
+- L07-27 · Technik & Computer · Was bewirkt das Komprimieren einer Datei in ein ZIP-Archiv? → Die Datei wird verkleinert, ohne Inhalt zu verlieren
+- L07-28 · Kunst, Literatur & Sprache · Welcher Maler ist berühmt für seine schmelzenden Uhren im Bild „Die Beständigkeit der Erinnerung“? → Salvador Dalí
+- L07-29 · Kunst, Literatur & Sprache · Welche Versform hat ein Haiku? → Drei Zeilen mit fünf, sieben und fünf Silben
+- L07-30 · Kunst, Literatur & Sprache · Welches Werk von Erich Maria Remarque schildert den Ersten Weltkrieg aus Sicht eines jungen Soldaten? → Im Westen nichts Neues
+
+## Level 8
+
+- L08-01 · Chemie · Warum färbt sich ein Kupferdach mit der Zeit grün? → Es bildet eine Schutzschicht aus Kupfersalzen, die Patina
+- L08-02 · Chemie · Welches Element ist das leichteste im Periodensystem? → Wasserstoff
+- L08-03 · Chemie · Was weist man mit Kalkwasser nach, das sich dabei milchig trübt? → Kohlenstoffdioxid
+- L08-04 · Physik · Warum fallen eine Feder und eine Bleikugel in einem luftleeren Raum gleich schnell? → Ohne Luftwiderstand beschleunigt die Schwerkraft alle gleich
+- L08-05 · Physik · Was entsteht, wenn man rotes und grünes Licht übereinander auf eine weiße Wand strahlt? → Gelb
+- L08-06 · Physik · Wie wird in einem Generator Strom erzeugt? → Durch Bewegung eines Magneten relativ zu einer Spule
+- L08-07 · Natur · Warum brauchen Venusfliegenfallen Insekten? → Sie wachsen auf nährstoffarmen Böden und holen sich so Stickstoff
+- L08-08 · Natur · Welches Tier gilt als größtes Tier, das jemals auf der Erde gelebt hat? → Der Blauwal
+- L08-09 · Natur · Wie entsteht ein Erdbeben meistens? → Durch ruckartiges Verschieben von Gesteinsplatten
+- L08-10 · Sport · Wie ist der Zehnkampf in der Leichtathletik aufgebaut? → Lauf-, Sprung- und Wurfdisziplinen an zwei Tagen
+- L08-11 · Sport · Was ist beim Eishockey ein „Bully“? → Das Einwerfen des Pucks zwischen zwei Spielern
+- L08-12 · Sport · In welcher Stadt fanden 1896 die ersten Olympischen Spiele der Neuzeit statt? → Athen
+- L08-13 · Motoren & Fahrzeuge · Was ist ein Wankelmotor? → Ein Motor mit dreieckigem, kreisendem Kolben
+- L08-14 · Motoren & Fahrzeuge · Wozu dient das Getriebe eines Autos? → Es passt die Motordrehzahl an die Geschwindigkeit an
+- L08-15 · Musik · Welches Instrument gibt im Orchester meist den Stimmton vor? → Die Oboe
+- L08-16 · Musik · Wie viele Saiten hat eine normale Gitarre? → 6
+- L08-17 · Geschichte & Politik · Wie wurden die Pyramiden von Gizeh im alten Ägypten vor allem genutzt? → Als Grabmäler für Pharaonen
+- L08-18 · Geschichte & Politik · Wer war der erste Bundeskanzler der Bundesrepublik Deutschland? → Konrad Adenauer
+- L08-19 · Geschichte & Politik · Was bezeichnet man als „Kalten Krieg“? → Den Konflikt zwischen USA und Sowjetunion ohne direkten Krieg
+- L08-20 · Wirtschaft & Finanzen · Was ist die Mehrwertsteuer? → Eine Steuer auf den Verkauf von Waren und Leistungen
+- L08-21 · Wirtschaft & Finanzen · Wer gilt als „Vater des Wirtschaftswunders“ und der Sozialen Marktwirtschaft in Westdeutschland? → Ludwig Erhard
+- L08-22 · Wirtschaft & Finanzen · Was ist ein Börsengang, englisch „IPO“? → Ein Unternehmen bietet erstmals Aktien öffentlich an
+- L08-23 · Filme & Serien · Welcher Film von 1939 wechselt von Sepia-Bildern zu leuchtendem Technicolor, als die Hauptfigur in einem Zauberland ankommt? → Der Zauberer von Oz
+- L08-24 · Filme & Serien · Was bedeutet „Binge-Watching“? → Viele Folgen einer Serie direkt hintereinander schauen
+- L08-25 · Technik & Computer · Was ist ein Pixel? → Der kleinste Bildpunkt einer digitalen Grafik
+- L08-26 · Technik & Computer · Was zeichnet einen „Computerwurm“ im Unterschied zu einem klassischen Virus aus? → Er verbreitet sich selbstständig über Netzwerke
+- L08-27 · Technik & Computer · Was bedeutet die Abkürzung „LED“? → Leuchtdiode
+- L08-28 · Kunst, Literatur & Sprache · Wofür ist der niederländische Maler Rembrandt besonders bekannt? → Für dramatische Hell-Dunkel-Kontraste
+- L08-29 · Kunst, Literatur & Sprache · Was ist ein Oxymoron? → Eine Verbindung widersprüchlicher Begriffe wie „bittersüß“
+- L08-30 · Kunst, Literatur & Sprache · Wer schrieb das Drama „Die Räuber“ über die verfeindeten Brüder Karl und Franz Moor? → Friedrich Schiller
+
+## Level 9
+
+- L09-01 · Chemie · Welches Metall ist bei Zimmertemperatur flüssig? → Quecksilber
+- L09-02 · Chemie · Was passiert chemisch, wenn Eisen rostet? → Eisen reagiert mit Sauerstoff und Wasser zu Eisenoxid
+- L09-03 · Chemie · Wozu dient das Haber-Bosch-Verfahren? → Zur Herstellung von Ammoniak, etwa für Dünger
+- L09-04 · Physik · Warum zeigt die Nadel eines Kompasses nach Norden? → Sie richtet sich am Magnetfeld der Erde aus
+- L09-05 · Physik · Wofür steht die Formel E = mc² von Albert Einstein? → Masse und Energie lassen sich ineinander umwandeln
+- L09-06 · Physik · Warum kocht Essen im Schnellkochtopf schneller? → Der höhere Druck erhöht die Siedetemperatur des Wassers
+- L09-07 · Natur · Was ist eine Metamorphose bei Schmetterlingen? → Die Umwandlung von der Raupe über die Puppe zum Falter
+- L09-08 · Natur · Welche Bäume liefern den Koalas fast ihre gesamte Nahrung? → Eukalyptusbäume
+- L09-09 · Natur · Welche Funktion hat das Hämoglobin im Blut? → Es transportiert Sauerstoff
+- L09-10 · Sport · Wie viele Spieler einer Mannschaft stehen beim Eishockey normalerweise gleichzeitig auf dem Eis? → 6, einschließlich Torhüter
+- L09-11 · Sport · Was ist das gelbe Trikot bei der Tour de France? → Das Trikot des Gesamtführenden
+- L09-12 · Sport · Warum trainieren viele Ausdauersportler zeitweise in großer Höhe? → Der Körper bildet dort mehr rote Blutkörperchen
+- L09-13 · Motoren & Fahrzeuge · Wofür steht beim Auto das „AdBlue“, das manche Dieselfahrzeuge nachtanken müssen? → Eine Harnstofflösung zur Senkung von Stickoxiden
+- L09-14 · Motoren & Fahrzeuge · Wer unternahm 1903 den ersten gesteuerten Motorflug mit einem Flugzeug? → Die Brüder Wright
+- L09-15 · Motoren & Fahrzeuge · Was misst ein Drehzahlmesser im Auto? → Wie oft sich die Kurbelwelle pro Minute dreht
+- L09-16 · Musik · Welcher Komponist wirkte ab 1723 als Thomaskantor in Leipzig? → Johann Sebastian Bach
+- L09-17 · Musik · Was ist ein Akkord? → Mehrere Töne, die gleichzeitig erklingen
+- L09-18 · Musik · Was zeichnet ein A-cappella-Stück aus? → Es wird ohne Instrumente nur mit Stimmen gesungen
+- L09-19 · Geschichte & Politik · Welches Ereignis markierte im September 1939 den Beginn des Zweiten Weltkriegs in Europa? → Der deutsche Überfall auf Polen
+- L09-20 · Geschichte & Politik · Wie viele Stimmen hat man bei der Bundestagswahl? → Zwei: eine Erst- und eine Zweitstimme
+- L09-21 · Wirtschaft & Finanzen · Was beschreibt der Begriff „Skaleneffekt“? → Die Stückkosten sinken, wenn mehr produziert wird
+- L09-22 · Wirtschaft & Finanzen · Was geschah 1923 in Deutschland mit der Währung? → Es kam zu einer Hyperinflation
+- L09-23 · Filme & Serien · Wo werden die „Oscars“ jährlich verliehen? → In Los Angeles
+- L09-24 · Filme & Serien · Was ist ein „Prequel“? → Ein Film, der zeitlich vor einem bekannten Werk spielt
+- L09-25 · Technik & Computer · Was ist die Aufgabe eines Betriebssystems? → Es verwaltet die Hardware und startet Programme
+- L09-26 · Technik & Computer · Wozu dient ein CAPTCHA auf Webseiten? → Es soll Menschen von automatischen Programmen unterscheiden
+- L09-27 · Technik & Computer · Was misst die Einheit „Mbit/s“ bei einem Internetanschluss? → Die Datenmenge, die pro Sekunde übertragen werden kann
+- L09-28 · Kunst, Literatur & Sprache · Welche Kunstschule wurde 1919 von Walter Gropius in Weimar gegründet? → Das Bauhaus
+- L09-29 · Kunst, Literatur & Sprache · Welche Sprache hat weltweit die meisten Menschen, die sie als Muttersprache sprechen? → Mandarin
+- L09-30 · Kunst, Literatur & Sprache · In welchem Werk kämpft ein Ritter gegen Windmühlen, die er für Riesen hält? → Don Quijote
+
+## Level 10
+
+- L10-01 · Chemie · Welcher Hauptbestandteil wird zur Herstellung von normalem Fensterglas geschmolzen? → Quarzsand
+- L10-02 · Chemie · Warum sind Tenside in Seife und Spülmittel gut zum Lösen von Fett? → Ein Ende ihrer Moleküle bindet an Wasser, das andere an Fett
+- L10-03 · Chemie · Warum sollte man brennendes Fett in der Pfanne nie mit Wasser löschen? → Das Wasser verdampft schlagartig und schleudert brennendes Fett heraus
+- L10-04 · Physik · Was ist die physikalische Einheit der Kraft? → Newton
+- L10-05 · Physik · Wie entstehen Ebbe und Flut hauptsächlich? → Durch die Anziehungskraft des Mondes
+- L10-06 · Physik · Warum ziehen sich Brücken bei Kälte zusammen und haben deshalb Dehnungsfugen? → Weil sich die meisten Stoffe bei Wärme ausdehnen
+- L10-07 · Natur · Warum leuchten Glühwürmchen? → Durch eine chemische Reaktion in ihrem Hinterleib
+- L10-08 · Natur · Was ist eine Tomate aus botanischer Sicht? → Eine Beere
+- L10-09 · Natur · Wie viele Chromosomen hat eine normale menschliche Körperzelle? → 46
+- L10-10 · Sport · Was ist beim Volleyball ein „Libero“? → Ein Abwehrspezialist im andersfarbigen Trikot
+- L10-11 · Sport · Welche Sportart wird mit Steinen auf Eis gespielt, deren Bahn die Mitspieler durch Wischen beeinflussen? → Curling
+- L10-12 · Sport · Wie viele Punkte zählt beim Basketball ein Korb von außerhalb der Dreierlinie? → 3
+- L10-13 · Motoren & Fahrzeuge · Was ist der Hauptvorteil eines Allradantriebs? → Bessere Traktion auf rutschigem Untergrund
+- L10-14 · Motoren & Fahrzeuge · Wofür wurde die Dampfmaschine in der Version von James Watt vor allem bekannt? → Für ihren deutlich besseren Wirkungsgrad
+- L10-15 · Motoren & Fahrzeuge · Was ist ein „Bugwulst“ an großen Schiffen? → Eine Ausbuchtung unter Wasser, die den Wellenwiderstand senkt
+- L10-16 · Musik · Was beschreibt der Quintenzirkel? → Die Verwandtschaft der Tonarten im Quintabstand
+- L10-17 · Musik · Welcher Komponist schrieb das Ballett „Schwanensee“? → Peter Tschaikowsky
+- L10-18 · Musik · Welches Musikinstrument ist typisch für die Musik der australischen Aborigines? → Das Didgeridoo
+- L10-19 · Geschichte & Politik · Wer gilt als Erfinder des Buchdrucks mit beweglichen Metalllettern in Europa? → Johannes Gutenberg
+- L10-20 · Geschichte & Politik · Wer war Nelson Mandela? → Ein Kämpfer gegen die Apartheid und später Präsident Südafrikas
+- L10-21 · Geschichte & Politik · Was bedeutet die Fünf-Prozent-Hürde bei der Bundestagswahl? → Parteien brauchen mindestens fünf Prozent der Zweitstimmen für Sitze nach Liste
+- L10-22 · Wirtschaft & Finanzen · Was versteht man unter „Fixkosten“ eines Unternehmens? → Kosten, die unabhängig von der produzierten Menge anfallen
+- L10-23 · Wirtschaft & Finanzen · Was ist die „Schufa“ in Deutschland? → Eine Auskunftei, die die Kreditwürdigkeit von Menschen bewertet
+- L10-24 · Filme & Serien · Welches Element ist für den Film Noir der 1940er-Jahre typisch? → Düstere Stimmung mit starken Licht-Schatten-Kontrasten
+- L10-25 · Filme & Serien · Was ist „Stop-Motion“? → Animation, bei der Figuren Bild für Bild bewegt und fotografiert werden
+- L10-26 · Technik & Computer · Was zeichnet ein OLED-Display gegenüber einem klassischen LCD aus? → Jeder Bildpunkt leuchtet selbst, ohne Hintergrundbeleuchtung
+- L10-27 · Technik & Computer · Was ist ein QR-Code? → Ein zweidimensionaler Code aus schwarzen und weißen Quadraten
+- L10-28 · Kunst, Literatur & Sprache · Welcher deutsche Künstler schuf um 1502 das berühmte Aquarell „Feldhase“? → Albrecht Dürer
+- L10-29 · Kunst, Literatur & Sprache · Was ist eine Fabel? → Eine kurze Erzählung, in der Tiere wie Menschen handeln
+- L10-30 · Wirtschaft & Finanzen · Was bedeutet es, wenn ein Unternehmen Insolvenz anmeldet? → Es kann seine fälligen Rechnungen nicht mehr bezahlen
+
+## Level 11
+
+- L11-01 · Chemie · Warum steigt ein mit Helium gefüllter Ballon nach oben? → Helium ist leichter als die umgebende Luft
+- L11-02 · Chemie · Was zeigt die Farbe der Flamme, wenn man Natriumverbindungen wie Kochsalz in eine Flamme hält? → Eine kräftig gelbe Färbung
+- L11-03 · Physik · Wie funktioniert eine Lupe? → Eine Sammellinse lässt nahe Dinge größer erscheinen
+- L11-04 · Physik · Warum sieht man vom Mond immer dieselbe Seite? → Er dreht sich einmal um sich selbst, während er die Erde einmal umrundet
+- L11-05 · Natur · Was bezeichnet man als Symbiose? → Ein Zusammenleben zweier Arten zum beiderseitigen Nutzen
+- L11-06 · Natur · Welche Mücken stechen Menschen und saugen Blut? → Nur die Weibchen
+- L11-07 · Natur · Was ist das größte Organ des Menschen? → Die Haut
+- L11-08 · Sport · Wofür steht beim Boxen ein „K. o.“? → Ein Boxer kann nach einem Niederschlag nicht weiterkämpfen
+- L11-09 · Sport · Was ist beim Golf das „Par“ eines Lochs? → Die vorgesehene Schlagzahl für gute Spieler
+- L11-10 · Sport · Warum wird ein 100-Meter-Lauf bei Rückenwind über 2,0 m/s nicht als Rekord anerkannt? → Der Wind würde die Läufer zu stark unterstützen
+- L11-11 · Motoren & Fahrzeuge · Wie funktioniert ein Airbag im Auto? → Ein Gasgenerator bläst ihn bei einem Aufprall in Millisekunden auf
+- L11-12 · Motoren & Fahrzeuge · Was versteht man unter dem „Cw-Wert“ eines Autos? → Eine Kennzahl für den Luftwiderstand der Form
+- L11-13 · Motoren & Fahrzeuge · Was ist ein Hybridauto? → Ein Auto mit Verbrennungs- und Elektromotor
+- L11-14 · Musik · Was zeichnet den Blues musikalisch typischerweise aus? → Ein Schema aus meist zwölf Takten und „Blue Notes“
+- L11-15 · Musik · Wie heißt das Festspielhaus, das Richard Wagner eigens für seine Opern bauen ließ? → Bayreuther Festspielhaus
+- L11-16 · Musik · Was ist ein Kanon in der Musik? → Mehrere Stimmen singen zeitversetzt dieselbe Melodie
+- L11-17 · Geschichte & Politik · Was war die Hanse? → Ein Bund von Kaufleuten und Städten im Nord- und Ostseeraum
+- L11-18 · Geschichte & Politik · Wie nennt man die Herrschaftsform, in der ein König uneingeschränkt regiert, wie Ludwig XIV. in Frankreich? → Absolutismus
+- L11-19 · Geschichte & Politik · Was beschloss die Wannseekonferenz im Januar 1942? → Die Organisation des Völkermords an den europäischen Juden
+- L11-20 · Wirtschaft & Finanzen · Was ist ein „Leerverkauf“ an der Börse? → Man verkauft geliehene Aktien und hofft auf fallende Kurse
+- L11-21 · Wirtschaft & Finanzen · Was ist eine Bilanz? → Eine Gegenüberstellung von Vermögen und Kapital zu einem Stichtag
+- L11-22 · Wirtschaft & Finanzen · Was beschreibt der Begriff „Kaufkraft“? → Wie viele Waren man sich für einen Geldbetrag leisten kann
+- L11-23 · Filme & Serien · Welche deutsche Krimireihe läuft seit 1970 im Ersten mit Ermittlerteams aus verschiedenen Städten? → Tatort
+- L11-24 · Filme & Serien · Was ist ein Storyboard bei der Filmproduktion? → Eine Folge von Zeichnungen, die die geplanten Einstellungen zeigt
+- L11-25 · Technik & Computer · Wer gilt als Erfinder des World Wide Web? → Tim Berners-Lee
+- L11-26 · Technik & Computer · Was ist ein „Bug“ in einem Computerprogramm? → Ein Fehler, der zu falschem Verhalten führt
+- L11-27 · Technik & Computer · Wofür steht „IP“ in „IP-Adresse“? → Internet Protocol
+- L11-28 · Kunst, Literatur & Sprache · Welcher Maler gehörte zur Künstlergruppe „Der Blaue Reiter“ und gilt als Wegbereiter der abstrakten Malerei? → Wassily Kandinsky
+- L11-29 · Kunst, Literatur & Sprache · Was ist eine Onomatopoesie? → Ein Wort, das ein Geräusch lautlich nachahmt
+- L11-30 · Kunst, Literatur & Sprache · Welche Novelle von Theodor Storm erzählt von Hauke Haien und dem Kampf gegen das Meer an der nordfriesischen Küste? → Der Schimmelreiter
+
+## Level 12
+
+- L12-01 · Chemie · Wodurch entsteht beim Braten von Fleisch die braune Kruste mit ihrem typischen Aroma? → Durch die Maillard-Reaktion von Zucker und Eiweiß
+- L12-02 · Chemie · Was haben Brausepulver und eine Brausetablette gemeinsam, wenn sie sprudeln? → Eine Säure setzt aus einem Carbonat Kohlenstoffdioxid frei
+- L12-03 · Chemie · Was ist ein Polymer? → Ein Riesenmolekül aus vielen gleichen Bausteinen
+- L12-04 · Physik · Warum hält ein Sicherheitsgurt die Insassen bei einem Aufprall zurück? → Weil sich die Körper wegen der Trägheit weiterbewegen wollen
+- L12-05 · Physik · Welche Strahlung macht einen Sonnenbrand? → Ultraviolette Strahlung
+- L12-06 · Physik · Warum hat ein Messer mit scharfer Klinge eine bessere Schneidwirkung als ein stumpfes? → Die Kraft wirkt auf eine kleinere Fläche, der Druck ist größer
+- L12-07 · Natur · Warum hat ein Zebra Streifen? → Sie halten wahrscheinlich Stechfliegen fern
+- L12-08 · Natur · Wo liegt die tiefste bekannte Stelle der Weltmeere? → Im Marianengraben im Pazifik
+- L12-09 · Sport · Wie viele Durchgänge, sogenannte Innings, hat ein reguläres Baseballspiel? → 9
+- L12-10 · Sport · Was ist beim Tischtennis ein Satz? → Ein Durchgang, der meist mit elf Punkten gewonnen wird
+- L12-11 · Motoren & Fahrzeuge · Was ist eine Rettungsgasse auf der Autobahn? → Eine Gasse zwischen den Spuren, die bei Stau für Einsatzkräfte frei bleibt
+- L12-12 · Motoren & Fahrzeuge · Warum lehnt sich ein Motorradfahrer in die Kurve? → Damit er nicht durch die Fliehkraft nach außen kippt
+- L12-13 · Motoren & Fahrzeuge · Was ist ein Zahnriemen im Motor? → Ein Riemen, der Kurbelwelle und Nockenwelle im Takt verbindet
+- L12-14 · Musik · Welche Oper von Georges Bizet spielt in Sevilla und handelt von einer freiheitsliebenden Frau? → Carmen
+- L12-15 · Musik · Was ist ein Metronom? → Ein Gerät, das ein gleichmäßiges Tempo vorgibt
+- L12-16 · Musik · Welcher Musiker gilt als „König des Rock ’n’ Roll“? → Elvis Presley
+- L12-17 · Geschichte & Politik · Was war die „Luftbrücke“ 1948/49? → Die Versorgung West-Berlins aus der Luft während der Blockade
+- L12-18 · Geschichte & Politik · Welche Stadt war die Hauptstadt des Byzantinischen Reiches? → Konstantinopel
+- L12-19 · Geschichte & Politik · Was garantiert Artikel 1 des Grundgesetzes? → Die Würde des Menschen ist unantastbar
+- L12-20 · Wirtschaft & Finanzen · Was ist eine Hypothek beziehungsweise Grundschuld? → Ein Kredit, der mit einem Grundstück abgesichert ist
+- L12-21 · Wirtschaft & Finanzen · Was bedeutet „Tarifautonomie“ in Deutschland? → Gewerkschaften und Arbeitgeber handeln Löhne ohne Staat aus
+- L12-22 · Wirtschaft & Finanzen · Was war der „Ölpreisschock“ von 1973? → Ein Preissprung durch Förderkürzungen arabischer Staaten
+- L12-23 · Filme & Serien · Was ist ein „Greenscreen“ beim Film? → Ein grüner Hintergrund, der später digital ersetzt wird
+- L12-24 · Filme & Serien · In welchem Land wurde die Filmtrilogie „Der Herr der Ringe“ von Peter Jackson gedreht? → Neuseeland
+- L12-25 · Technik & Computer · Was ist eine „Cloud“ im Zusammenhang mit Computern? → Speicher und Dienste auf Servern, die man übers Internet nutzt
+- L12-26 · Technik & Computer · Was ist ein Transistor? → Ein Halbleiterbauteil, das Strom schalten und verstärken kann
+- L12-27 · Technik & Computer · Was ist „Ransomware“? → Schadsoftware, die Daten verschlüsselt und Lösegeld fordert
+- L12-28 · Kunst, Literatur & Sprache · Was kennzeichnet gotische Kirchen wie den Kölner Dom? → Spitzbögen, hohe Fenster und Strebewerk
+- L12-29 · Kunst, Literatur & Sprache · Was ist ein „Anagramm“? → Ein Wort, dessen Buchstaben neu angeordnet ein anderes Wort ergeben
+- L12-30 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Buddenbrooks“ über den Niedergang einer Lübecker Kaufmannsfamilie? → Thomas Mann
+
+## Level 13
+
+- L13-01 · Chemie · Warum bringt eine Zwiebel beim Schneiden die Augen zum Tränen? → Beim Zerschneiden entsteht ein reizendes Schwefelgas
+- L13-02 · Chemie · Wofür steht der Begriff „exotherme Reaktion“? → Eine Reaktion, bei der Energie als Wärme frei wird
+- L13-03 · Chemie · Welches Element ist der Hauptbestandteil von Computerchips? → Silizium
+- L13-04 · Physik · Wie entstehen die Jahreszeiten auf der Erde? → Durch die Neigung der Erdachse gegenüber ihrer Umlaufbahn
+- L13-05 · Physik · Was ist eine Supernova? → Die gewaltige Explosion eines Sterns
+- L13-06 · Physik · Was ist eine Wärmebildkamera in der Lage zu messen? → Die Infrarotstrahlung, die Körper abgeben
+- L13-07 · Natur · Welche Rolle spielt der Regenwurm für den Boden? → Er lockert ihn auf und verwandelt Pflanzenreste in Humus
+- L13-08 · Natur · Wie verhindert eine Impfung eine spätere Erkrankung? → Das Immunsystem lernt, den Erreger zu erkennen
+- L13-09 · Natur · Was unterscheidet einen Hai von einem Delfin grundlegend? → Der Hai ist ein Fisch, der Delfin ein Säugetier
+- L13-10 · Sport · Was ist beim Fußball ein „indirekter Freistoß“? → Ein Freistoß, bei dem ein Tor nur zählt, wenn ein zweiter Spieler den Ball berührt hat
+- L13-11 · Sport · Was bedeutet „Ippon“ im Judo? → Ein voller Punkt, der den Kampf sofort beendet
+- L13-12 · Sport · Wo werden die Tennisturniere der vier Grand Slams ausgetragen? → Melbourne, Paris, Wimbledon und New York
+- L13-13 · Motoren & Fahrzeuge · Welches Fahrzeug wurde ab 1938 als „Volkswagen“ entwickelt und später als „Käfer“ bekannt? → Der VW Typ 1
+- L13-14 · Motoren & Fahrzeuge · Wozu dient die Lambdasonde im Abgasstrang? → Sie misst den Sauerstoff im Abgas, damit das Gemisch passt
+- L13-15 · Musik · Was gibt das Vorzeichen „♭“ (b) vor einer Note an? → Der Ton wird um einen Halbton erniedrigt
+- L13-16 · Musik · Welche Musikrichtung entstand Mitte der 1970er-Jahre als roher, einfacher Gegenentwurf zu aufwendigem Rock? → Punk
+- L13-17 · Geschichte & Politik · Welche Stadt war Ziel der Pilgerfahrten und Kriegszüge, die als Kreuzzüge bezeichnet werden? → Jerusalem
+- L13-18 · Geschichte & Politik · Was wurde auf dem Wiener Kongress 1814/15 verhandelt? → Die Neuordnung Europas nach Napoleons Niederlage
+- L13-19 · Geschichte & Politik · Was war die Apartheid in Südafrika? → Ein System staatlicher Rassentrennung
+- L13-20 · Wirtschaft & Finanzen · Was ist der Unterschied zwischen Umsatz und Gewinn? → Umsatz sind alle Einnahmen, Gewinn bleibt nach Abzug der Kosten
+- L13-21 · Wirtschaft & Finanzen · Was beschreibt der Begriff „Globalisierung“ wirtschaftlich? → Die zunehmende weltweite Verflechtung von Handel und Produktion
+- L13-22 · Wirtschaft & Finanzen · Was ist „Crowdfunding“? → Viele Menschen finanzieren ein Projekt mit kleinen Beträgen
+- L13-23 · Filme & Serien · Welcher Disney-Film von 1937 war der erste abendfüllende Zeichentrickfilm aus den Disney-Studios? → Schneewittchen
+- L13-24 · Filme & Serien · Was ist eine „Miniserie“? → Eine abgeschlossene Geschichte in wenigen Folgen
+- L13-25 · Technik & Computer · Was misst die Einheit „Megapixel“ bei einer Digitalkamera? → Die Anzahl der Bildpunkte in Millionen
+- L13-26 · Technik & Computer · Wofür steht die Abkürzung „USB“? → Universal Serial Bus
+- L13-27 · Technik & Computer · Welche Firma brachte 1972 mit „Pong“ eines der ersten kommerziell erfolgreichen Videospiele heraus? → Atari
+- L13-28 · Kunst, Literatur & Sprache · Wer schuf die Skulptur „Der Denker“? → Auguste Rodin
+- L13-29 · Kunst, Literatur & Sprache · Wie viele grammatische Fälle hat die deutsche Sprache? → 4
+- L13-30 · Kunst, Literatur & Sprache · Wer schrieb den Roman „1984“ mit dem allgegenwärtigen „Großen Bruder“? → George Orwell
+
+## Level 14
+
+- L14-01 · Chemie · Was bedeutet die Ordnungszahl eines Elements im Periodensystem? → Die Zahl der Protonen im Kern
+- L14-02 · Chemie · Wer stellte 1869 eine der ersten Fassungen des Periodensystems vor und sagte dabei noch unbekannte Elemente voraus? → Dmitri Mendelejew
+- L14-03 · Chemie · Warum wird Wasserstoffperoxid zum Bleichen von Haaren verwendet? → Es zerstört Farbstoffe durch Oxidation
+- L14-04 · Physik · Was ist eine Sonnenfinsternis? → Der Mond schiebt sich zwischen Sonne und Erde
+- L14-05 · Physik · Was gibt die Frequenz eines Tons an? → Wie oft die Luft pro Sekunde schwingt
+- L14-06 · Physik · Warum wird ein schwarzes Auto in der Sonne heißer als ein weißes? → Schwarze Flächen nehmen mehr Licht auf
+- L14-07 · Natur · Warum werfen viele Laubbäume im Herbst ihre Blätter ab? → Sie würden im Winter über die Blätter zu viel Wasser verlieren
+- L14-08 · Natur · Was fressen Pandas fast ausschließlich? → Bambus
+- L14-09 · Natur · Welche Funktion haben die Nieren im menschlichen Körper? → Sie filtern das Blut und bilden Urin
+- L14-10 · Sport · Was ist beim Stabhochsprung entscheidend für große Höhen? → Die Energie des Anlaufs wird im biegsamen Stab gespeichert
+- L14-11 · Sport · Welche Bedeutung hat eine Rote Karte im Fußball? → Der Spieler muss das Feld verlassen und darf nicht ersetzt werden
+- L14-12 · Sport · Was bedeutet beim Darts die Zahl 180? → Die höchstmögliche Punktzahl mit drei Pfeilen
+- L14-13 · Motoren & Fahrzeuge · Wofür ist ein „Tempomat“ im Auto da? → Er hält eine eingestellte Geschwindigkeit automatisch
+- L14-14 · Motoren & Fahrzeuge · Warum ist ein Containerschiff mit Bugstrahlruder leichter im Hafen zu manövrieren? → Eine Querschraube im Bug schiebt das Schiff seitwärts
+- L14-15 · Motoren & Fahrzeuge · Was ist ein „Transrapid“? → Eine Magnetschwebebahn
+- L14-16 · Musik · Welche Instrumentengruppe gehört nicht zu den klassischen Gruppen im Sinfonieorchester? → Zupfgitarren
+- L14-17 · Musik · Was macht ein Kapodaster an einer Gitarre? → Er verkürzt alle Saiten gleichzeitig und hebt so die Tonhöhe an
+- L14-18 · Musik · Welcher Komponist schrieb rund 600 Lieder, darunter den Liederzyklus „Winterreise“? → Franz Schubert
+- L14-19 · Geschichte & Politik · Welches Ereignis leitete 1989 den Zerfall des Ostblocks mit ein, als Ungarn im Sommer seine Grenze öffnete? → Die Öffnung des Eisernen Vorhangs zu Österreich
+- L14-20 · Geschichte & Politik · Wer wählt in Deutschland den Bundespräsidenten? → Die Bundesversammlung
+- L14-21 · Wirtschaft & Finanzen · Was ist ein Girokonto? → Ein Konto für den täglichen Zahlungsverkehr
+- L14-22 · Wirtschaft & Finanzen · Was bedeutet „Inflation“ für Menschen mit Bargeld unter dem Kopfkissen? → Ihr Geld verliert an Kaufkraft
+- L14-23 · Filme & Serien · Wer spielte die Hauptrolle in Charlie Chaplins Stummfilmen als „der Tramp“? → Charlie Chaplin selbst
+- L14-24 · Filme & Serien · Was bedeutet die Abkürzung „FSK“ auf deutschen Filmen? → Freiwillige Selbstkontrolle der Filmwirtschaft
+- L14-25 · Technik & Computer · Was ist die Aufgabe einer Firewall? → Sie kontrolliert den Datenverkehr und blockiert unerwünschte Verbindungen
+- L14-26 · Technik & Computer · Wie viel Byte sind ein Kilobyte im traditionellen Binärverständnis von Computern? → 1.024
+- L14-27 · Technik & Computer · Was bedeutet „Ende-zu-Ende-Verschlüsselung“ bei Messengern? → Nur Sender und Empfänger können die Nachricht lesen
+- L14-28 · Kunst, Literatur & Sprache · Welche Säulenordnung der griechischen Antike ist an ihren schneckenförmigen Kapitellen zu erkennen? → Die ionische
+- L14-29 · Kunst, Literatur & Sprache · Welches Satzzeichen trennt im Deutschen in der Regel einen Nebensatz vom Hauptsatz? → Das Komma
+- L14-30 · Kunst, Literatur & Sprache · Welcher Dichter schrieb „Deutschland. Ein Wintermärchen“? → Heinrich Heine
+
+## Level 15
+
+- L15-01 · Chemie · Was ist die chemische Formel von Kochsalz? → NaCl
+- L15-02 · Chemie · Warum färbt sich eine Jodlösung auf einer Kartoffelscheibe blauschwarz? → Jod bildet mit Stärke einen dunklen Komplex
+- L15-03 · Chemie · Wofür nutzt man in Schwimmbädern Chlor? → Um Keime im Wasser abzutöten
+- L15-04 · Physik · Warum hört man ein Echo? → Schall wird an einer Fläche zurückgeworfen
+- L15-05 · Physik · Was ist Kernfusion? → Leichte Atomkerne verschmelzen zu einem schwereren
+- L15-06 · Physik · Warum fühlt sich nasse Haut bei Wind kalt an? → Verdunstendes Wasser entzieht der Haut Wärme
+- L15-07 · Natur · Was ist das Besondere an Seepferdchen bei der Fortpflanzung? → Die Männchen tragen den Nachwuchs aus
+- L15-08 · Natur · Warum gilt der Wolf als wichtig für Ökosysteme wie den Yellowstone-Nationalpark? → Er reguliert die Zahl der Pflanzenfresser und schützt so die Vegetation
+- L15-09 · Natur · Was sind die Stacheln eines Kaktus aus botanischer Sicht? → Umgewandelte Blätter
+- L15-10 · Sport · Warum gibt es beim Sprint einen Fehlstart, wenn jemand schneller als 0,1 Sekunden nach dem Schuss reagiert? → Schneller kann ein Mensch nicht auf den Schuss reagieren
+- L15-11 · Sport · Wie viele Felder hat ein Schachbrett? → 64
+- L15-12 · Sport · Was ist ein „Hattrick“ im Fußball im klassischen Sinn? → Ein Spieler erzielt drei Tore in Folge in einer Halbzeit
+- L15-13 · Motoren & Fahrzeuge · Was ist der Unterschied zwischen einer Scheiben- und einer Trommelbremse? → Bei der Scheibenbremse drücken Beläge von außen auf eine Scheibe
+- L15-14 · Motoren & Fahrzeuge · Warum segelt ein Segelboot beim „Kreuzen“ im Zickzack? → Weil es nicht direkt gegen den Wind fahren kann
+- L15-15 · Motoren & Fahrzeuge · Was ist eine Nockenwelle im Motor? → Eine Welle, die die Ventile öffnet und schließt
+- L15-16 · Musik · Welches Instrument hat Pedale, mit denen die Saiten umgestimmt werden? → Die Konzertharfe
+- L15-17 · Musik · Was ist eine Sinfonie? → Ein mehrsätziges Werk für Orchester
+- L15-18 · Musik · Welche Stadt gilt als Wiege des Jazz? → New Orleans
+- L15-19 · Geschichte & Politik · Wofür ist der babylonische König Hammurapi bis heute bekannt? → Für eine der ältesten erhaltenen Gesetzessammlungen
+- L15-20 · Geschichte & Politik · Wer war Mahatma Gandhi? → Ein Anführer der indischen Unabhängigkeitsbewegung
+- L15-21 · Geschichte & Politik · Was regeln die Genfer Konventionen? → Den Schutz von Verwundeten, Gefangenen und Zivilisten im Krieg
+- L15-22 · Wirtschaft & Finanzen · Was ist eine Subvention? → Eine staatliche Unterstützung für Unternehmen oder Branchen
+- L15-23 · Wirtschaft & Finanzen · Was beschreibt das Prinzip des Generationenvertrags bei der gesetzlichen Rente? → Die Beschäftigten zahlen die Renten der heutigen Rentner
+- L15-24 · Wirtschaft & Finanzen · Was ist „Leasing“? → Man nutzt etwa ein Auto gegen Raten, ohne es zu besitzen
+- L15-25 · Filme & Serien · Wie viele Einzelbilder pro Sekunde zeigt ein klassischer Kinofilm? → 24
+- L15-26 · Filme & Serien · Welche Serie spielt in der fiktiven Stadt Springfield und läuft seit 1989? → Die Simpsons
+- L15-27 · Technik & Computer · Was ist ein „Cookie“ beim Surfen im Internet? → Eine kleine Datei, in der eine Website Informationen speichert
+- L15-28 · Technik & Computer · Wofür steht „KI“ in der Informatik? → Künstliche Intelligenz
+- L15-29 · Kunst, Literatur & Sprache · Welches Stilmittel ist „Die Sonne lacht“? → Eine Personifikation
+- L15-30 · Kunst, Literatur & Sprache · Wer malte das Bild „Der Schrei“ mit einer verzweifelten Figur auf einer Brücke? → Edvard Munch
+
+## Level 16
+
+- L16-01 · Chemie · Warum färbt sich Rotkohlsaft blau, wenn man etwas Natron hineingibt? → Er enthält Farbstoffe, die je nach pH-Wert die Farbe ändern
+- L16-02 · Chemie · Warum brennen feine Holzspäne viel schneller als ein dicker Holzklotz? → Sie haben im Verhältnis eine größere Oberfläche für den Sauerstoff
+- L16-03 · Physik · Warum kann ein Wasserläufer über einen Teich laufen, ohne einzusinken? → Die Oberflächenspannung des Wassers trägt ihn
+- L16-04 · Physik · Was ist der Vorteil eines Flaschenzugs mit mehreren Rollen? → Man braucht weniger Kraft, muss das Seil aber länger ziehen
+- L16-05 · Natur · Wozu wechseln Chamäleons vor allem ihre Farbe? → Zur Verständigung und zur Regulierung der Körpertemperatur
+- L16-06 · Natur · Was versteht man unter Permafrost? → Boden, der über mindestens zwei Jahre durchgehend gefroren ist
+- L16-07 · Natur · Warum kaut eine Kuh als Wiederkäuer ihr Futter mehrmals? → Sie kann so schwer verdauliches Gras besser aufschließen
+- L16-08 · Sport · Wann kommt es beim Tennis in einem Satz zum Tiebreak? → Beim Spielstand von 6:6 Spielen
+- L16-09 · Sport · Was gibt der K-Punkt beim Skispringen an? → Die Bezugsweite der Schanze, für die es 60 Weitenpunkte gibt
+- L16-10 · Sport · Wie lang ist eine Bahn in einem olympischen Schwimmbecken? → 50 Meter
+- L16-11 · Motoren & Fahrzeuge · Was erfand Karl Drais im Jahr 1817? → Eine Laufmaschine, einen Vorläufer des Fahrrads
+- L16-12 · Motoren & Fahrzeuge · Was ist typisch für einen Zweitaktmotor, etwa in einem alten Mofa? → Er hat in jeder Kurbelwellenumdrehung einen Arbeitstakt
+- L16-13 · Motoren & Fahrzeuge · Was gibt in der Schifffahrt die Einheit „Knoten“ an? → Die Geschwindigkeit in Seemeilen pro Stunde
+- L16-14 · Musik · Welche Band veröffentlichte 1969 das Album „Abbey Road“ mit dem berühmten Zebrastreifen-Cover? → The Beatles
+- L16-15 · Musik · Was ist ein Oratorium, wie Händels „Messias“? → Ein großes Werk für Chor, Solisten und Orchester ohne szenische Aufführung
+- L16-16 · Musik · Welche Dur-Tonart kommt ohne Kreuze und ohne ♭-Vorzeichen aus? → C-Dur
+- L16-17 · Geschichte & Politik · Wie endete das Leben von Julius Caesar im Jahr 44 vor Christus? → Er wurde von Senatoren in Rom erstochen
+- L16-18 · Geschichte & Politik · Worum ging es bei der Kubakrise im Jahr 1962? → Um sowjetische Atomraketen auf Kuba nahe der USA
+- L16-19 · Geschichte & Politik · Was bedeutet das „konstruktive Misstrauensvotum“ im Grundgesetz? → Der Bundestag kann die Kanzlerin oder den Kanzler nur abwählen, wenn er zugleich eine Nachfolge wählt
+- L16-20 · Wirtschaft & Finanzen · Was ist der DAX? → Ein Aktienindex großer deutscher Unternehmen
+- L16-21 · Wirtschaft & Finanzen · Was ist ein Zoll? → Eine Abgabe auf Waren, die über eine Grenze gebracht werden
+- L16-22 · Wirtschaft & Finanzen · Wie funktioniert ein Franchise-System, etwa bei vielen Schnellrestaurants? → Selbstständige führen Filialen unter einer fremden Marke gegen Gebühr
+- L16-23 · Filme & Serien · Was ist eine Plansequenz im Film? → Eine lange Szene, die ohne sichtbaren Schnitt gedreht ist
+- L16-24 · Filme & Serien · Was zeigt der sogenannte Kuleschow-Effekt? → Ein Gesicht wirkt je nach vorher gezeigtem Bild anders
+- L16-25 · Technik & Computer · Was macht ein Compiler? → Er übersetzt Programmcode in Maschinensprache
+- L16-26 · Technik & Computer · Wofür steht die Abkürzung HTML? → Hypertext Markup Language
+- L16-27 · Technik & Computer · Wozu dient Wärmeleitpaste zwischen Prozessor und Kühler? → Sie füllt winzige Luftspalten, damit die Wärme besser abfließt
+- L16-28 · Kunst, Literatur & Sprache · Was ist ein Akrostichon? → Ein Gedicht, bei dem die Anfangsbuchstaben der Zeilen ein Wort ergeben
+- L16-29 · Kunst, Literatur & Sprache · Welche berühmte Parabel steht im Zentrum von Lessings Drama „Nathan der Weise“? → Die Ringparabel
+- L16-30 · Kunst, Literatur & Sprache · Was kennzeichnet ein Fresko? → Die Farbe wird auf den noch feuchten Putz gemalt
+
+## Level 17
+
+- L17-01 · Chemie · Aus welchem Gas besteht Erdgas zum größten Teil? → Methan
+- L17-02 · Chemie · Warum zündet ein Sicherheitsstreichholz nur an der Reibfläche der Schachtel? → Der nötige rote Phosphor sitzt auf der Reibfläche, nicht am Kopf
+- L17-03 · Chemie · Warum wird Speiseöl ranzig, wenn es lange offen im Licht steht? → Fette reagieren mit Sauerstoff und zerfallen
+- L17-04 · Physik · Warum schwimmt Eis auf Wasser? → Eis hat eine geringere Dichte als flüssiges Wasser
+- L17-05 · Physik · Wie entzieht ein Kühlschrank seinem Innenraum Wärme? → Ein Kältemittel verdampft innen und gibt die Wärme außen wieder ab
+- L17-06 · Physik · Warum scheinen Sterne am Nachthimmel zu funkeln? → Luftbewegungen in der Atmosphäre lenken ihr Licht ständig leicht ab
+- L17-07 · Natur · Was versteht man in der Biologie unter Mimikry? → Harmlose Tiere ahmen gefährliche Arten nach
+- L17-08 · Natur · Woraus ist Bernstein entstanden? → Aus dem Harz urzeitlicher Bäume
+- L17-09 · Sport · Was ist beim Tennis ein „Ass“? → Ein Aufschlag, den der Gegner nicht berührt
+- L17-10 · Sport · Wie viele Punkte bringt ein Touchdown im American Football? → 6
+- L17-11 · Motoren & Fahrzeuge · Was gibt der Hubraum eines Motors an? → Das Volumen, das alle Kolben bei ihrer Bewegung zusammen verdrängen
+- L17-12 · Motoren & Fahrzeuge · Warum fährt ein Flugzeug vor der Landung die Landeklappen aus? → Damit es auch bei geringer Geschwindigkeit genug Auftrieb hat
+- L17-13 · Motoren & Fahrzeuge · Was passiert beim Aquaplaning? → Die Reifen schwimmen auf einem Wasserfilm und verlieren den Kontakt zur Straße
+- L17-14 · Musik · Was ist ein Requiem, wie es etwa Mozart komponierte? → Eine Totenmesse
+- L17-15 · Musik · Welches Instrument ist das tiefste Streichinstrument im Sinfonieorchester? → Der Kontrabass
+- L17-16 · Musik · Was ist eine Synkope? → Eine Betonung, die auf eine sonst unbetonte Zählzeit verschoben ist
+- L17-17 · Geschichte & Politik · Mit welcher Mission betraten 1969 erstmals Menschen den Mond? → Apollo 11
+- L17-18 · Geschichte & Politik · Was gewährte das Edikt von Nantes im Jahr 1598 in Frankreich? → Den protestantischen Hugenotten weitgehende Religionsfreiheit
+- L17-19 · Geschichte & Politik · Was bedeutet Föderalismus in Deutschland? → Bund und Länder teilen sich die staatlichen Aufgaben
+- L17-20 · Wirtschaft & Finanzen · Was ist der Unterschied zwischen Brutto- und Nettolohn? → Netto ist, was nach Steuern und Sozialabgaben übrig bleibt
+- L17-21 · Wirtschaft & Finanzen · Was ist ein Dispositionskredit, kurz „Dispo“? → Die Möglichkeit, das Girokonto bis zu einem Rahmen zu überziehen
+- L17-22 · Wirtschaft & Finanzen · Was bedeutet „Just-in-time“-Produktion? → Teile werden erst geliefert, wenn sie gebraucht werden
+- L17-23 · Filme & Serien · Was ist ein „Director’s Cut“? → Eine Filmfassung nach den Vorstellungen der Regie
+- L17-24 · Filme & Serien · Was versteht man im deutschen Kino unter Synchronisation? → Die Dialoge werden von Sprechern auf Deutsch neu eingesprochen
+- L17-25 · Technik & Computer · Was ist ein Cache, etwa im Browser? → Ein Zwischenspeicher für Daten, die man oft braucht
+- L17-26 · Technik & Computer · Was leistet ein VPN? → Es leitet den Datenverkehr verschlüsselt über einen anderen Server
+- L17-27 · Technik & Computer · Wie funktioniert kontaktloses Bezahlen per Karte oder Handy? → Über NFC, eine Funktechnik für wenige Zentimeter Abstand
+- L17-28 · Kunst, Literatur & Sprache · Welchem Dichter der Antike werden die Epen „Ilias“ und „Odyssee“ zugeschrieben? → Homer
+- L17-29 · Kunst, Literatur & Sprache · Was ist typisch für die Pop Art, etwa bei Andy Warhol? → Motive aus Werbung, Comics und Konsum werden zu Kunst
+- L17-30 · Kunst, Literatur & Sprache · Wofür verwendet man im Deutschen den Konjunktiv I, etwa in „Er sagt, er sei müde“? → Für die indirekte Rede
+
+## Level 18
+
+- L18-01 · Chemie · Was zeichnet einen Thermoplast wie PET aus? → Er wird beim Erwärmen weich und lässt sich neu formen
+- L18-02 · Chemie · Welcher Stoff ist der Hauptbestandteil von Kalkstein, Marmor und Muschelschalen? → Calciumcarbonat
+- L18-03 · Chemie · Was geschieht, wenn man durch Wasser mit etwas Salz oder Säure Gleichstrom leitet? → Das Wasser wird in Wasserstoff und Sauerstoff zerlegt
+- L18-04 · Physik · Ein schweres Kind will mit einem leichten Kind wippen. Was hilft? → Das schwere Kind rückt näher an die Mitte
+- L18-05 · Physik · Wodurch entsteht der Überschallknall eines Kampfjets? → Durch eine Druckwelle, die er beim schnelleren Flug als der Schall vor sich herschiebt
+- L18-06 · Physik · Wie erwärmt eine Mikrowelle das Essen? → Ihre Strahlung bringt vor allem Wassermoleküle in Bewegung
+- L18-07 · Natur · Wie lange ist ein Afrikanischer Elefant ungefähr trächtig? → Etwa 22 Monate
+- L18-08 · Natur · Warum können Eulen nahezu lautlos fliegen? → Ihre Federn haben weiche, gefranste Kanten
+- L18-09 · Natur · Wie entsteht ein Flussdelta wie das des Nils? → Der Fluss lagert an seiner Mündung Sand und Schlamm ab
+- L18-10 · Sport · Wie lang ist die Strecke eines Marathonlaufs? → 42,195 km
+- L18-11 · Sport · Was bedeutet ein „Patt“ im Schach? → Der Spieler am Zug kann nicht ziehen, ohne im Schach zu stehen
+- L18-12 · Sport · Was bedeutet eine geschwenkte gelbe Flagge im Motorsport? → Gefahr auf der Strecke, Überholen ist verboten
+- L18-13 · Motoren & Fahrzeuge · Was bewirkt die Servolenkung in einem Auto? → Sie verstärkt die Lenkkraft des Fahrers
+- L18-14 · Motoren & Fahrzeuge · Mit welchem Treibstoff fliegen große Passagierjets mit Strahltriebwerk? → Mit Kerosin
+- L18-15 · Musik · Wie verändert ein Trompeter die Tonhöhe? → Mit drei Ventilen und der Spannung der Lippen
+- L18-16 · Musik · Was ist ein Leitmotiv, wie es Richard Wagner in seinen Opern verwendet? → Eine kurze Tonfolge, die für eine Figur oder Idee steht
+- L18-17 · Geschichte & Politik · Wofür steht Otto von Bismarck in der deutschen Geschichte vor allem? → Für die Gründung des Deutschen Kaiserreichs 1871
+- L18-18 · Geschichte & Politik · Was war der „Prager Frühling“ 1968? → Ein Reformversuch in der Tschechoslowakei, den Truppen des Warschauer Pakts beendeten
+- L18-19 · Geschichte & Politik · In welchem Land begann im 18. Jahrhundert die Industrielle Revolution? → Großbritannien
+- L18-20 · Wirtschaft & Finanzen · Was beschreibt die Rendite einer Geldanlage? → Den jährlichen Ertrag im Verhältnis zum eingesetzten Kapital
+- L18-21 · Wirtschaft & Finanzen · Was gibt der effektive Jahreszins bei einem Kredit an? → Die gesamten jährlichen Kosten des Kredits einschließlich Gebühren
+- L18-22 · Wirtschaft & Finanzen · Was ist eine Genossenschaft, etwa eine Wohnungs- oder Volksbank? → Ein Unternehmen, das seinen Mitgliedern gemeinsam gehört
+- L18-23 · Filme & Serien · Was ist ein „Cameo“ in einem Film? → Ein kurzer Gastauftritt einer bekannten Person
+- L18-24 · Filme & Serien · Was versteht man unter „Product Placement“? → Markenprodukte werden gegen Bezahlung gezielt im Bild gezeigt
+- L18-25 · Technik & Computer · Warum hält ein Handyakku nach einigen Jahren nicht mehr so lange? → Seine Zellen altern chemisch mit jedem Ladezyklus
+- L18-26 · Technik & Computer · Wozu dient eine Programmierschnittstelle, kurz API? → Damit Programme nach festen Regeln miteinander Daten austauschen können
+- L18-27 · Technik & Computer · Was passiert beim Streaming eines Films? → Die Daten werden während des Abspielens laufend übertragen
+- L18-28 · Kunst, Literatur & Sprache · Was zeigt ein Stillleben in der Malerei? → Unbewegte Gegenstände wie Obst, Blumen oder Gefäße
+- L18-29 · Kunst, Literatur & Sprache · Was bedeutet der Epochenname „Renaissance“? → Wiedergeburt, gemeint ist die der Antike
+- L18-30 · Kunst, Literatur & Sprache · Wer schrieb die Erzählung „Der kleine Prinz“? → Antoine de Saint-Exupéry
+
+## Level 19
+
+- L19-01 · Chemie · Was entsteht, wenn Hefe bei der Gärung Zucker abbaut? → Alkohol und Kohlenstoffdioxid
+- L19-02 · Chemie · Warum wird ein angeschnittener Apfel an der Luft braun? → Enzyme lassen Inhaltsstoffe mit Sauerstoff reagieren
+- L19-03 · Chemie · Welche Säure ist der wichtigste Bestandteil der Magensäure? → Salzsäure
+- L19-04 · Physik · Warum kann ein sehr lauter, genau passender Ton ein Weinglas zerspringen lassen? → Das Glas schwingt in seiner Eigenfrequenz immer stärker mit
+- L19-05 · Physik · Was gibt die Einheit Volt an? → Die elektrische Spannung
+- L19-06 · Physik · Wie entsteht eine Fata Morgana in der Wüste? → Licht wird in unterschiedlich warmen Luftschichten abgelenkt
+- L19-07 · Natur · Wo entstehen tropische Wirbelstürme wie Hurrikane? → Über sehr warmem Meerwasser
+- L19-08 · Natur · Welches Organ bildet das Hormon Insulin? → Die Bauchspeicheldrüse
+- L19-09 · Natur · Warum ist Meerwasser salzig, Flusswasser aber kaum? → Flüsse tragen Salze aus Gestein ins Meer, wo sie sich beim Verdunsten anreichern
+- L19-10 · Sport · Wann begeht ein Basketballspieler einen Schrittfehler? → Wenn er mit dem Ball in der Hand zu viele Schritte macht, ohne zu dribbeln
+- L19-11 · Sport · Warum fahren Radrennfahrer im Peloton dicht hintereinander? → Im Windschatten brauchen sie deutlich weniger Kraft
+- L19-12 · Sport · Was gibt das Handicap eines Golfspielers an? → Wie viele Schläge er im Schnitt über dem Platzstandard liegt
+- L19-13 · Motoren & Fahrzeuge · Wozu dienen die Stoßdämpfer eines Autos? → Sie bremsen das Nachschwingen der Federn ab
+- L19-14 · Motoren & Fahrzeuge · Was bedeutet die Zahl 205 in der Reifengröße „205/55 R16“? → Die Reifenbreite in Millimetern
+- L19-15 · Motoren & Fahrzeuge · Wie taucht ein U-Boot ab? → Es flutet Tanks mit Wasser und wird so schwerer
+- L19-16 · Musik · Wer komponierte das bekannte Klavierstück „Für Elise“? → Ludwig van Beethoven
+- L19-17 · Musik · Was ist Gospel? → Religiöse Musik afroamerikanischer Kirchen
+- L19-18 · Musik · Was ist eine Arie in der Oper? → Ein Sologesang, oft mit Gefühlen einer Figur
+- L19-19 · Geschichte & Politik · Welche bis heute nachwirkende Neuerung führte Napoleon 1804 in Frankreich ein? → Den Code civil, ein einheitliches bürgerliches Gesetzbuch
+- L19-20 · Geschichte & Politik · Wann trat das Grundgesetz der Bundesrepublik Deutschland in Kraft? → 1949
+- L19-21 · Wirtschaft & Finanzen · Was beschreibt man in der Volkswirtschaft mit dem Begriff Konjunktur? → Die Schwankungen der wirtschaftlichen Aktivität
+- L19-22 · Wirtschaft & Finanzen · Was legt die Schuldenbremse im Grundgesetz fest? → Bund und Länder dürfen nur sehr begrenzt neue Schulden aufnehmen
+- L19-23 · Filme & Serien · Was ist ein „Spoiler“ bei Filmen und Serien? → Eine Information, die eine Wendung der Handlung vorwegnimmt
+- L19-24 · Filme & Serien · Wofür steht die Abkürzung CGI beim Film? → Computer Generated Imagery, also am Computer erzeugte Bilder
+- L19-25 · Technik & Computer · Warum ist ein langes Passwort meist sicherer als ein kurzes? → Die Zahl möglicher Kombinationen wächst mit jeder Stelle stark
+- L19-26 · Technik & Computer · Wofür ist eine Grafikkarte (GPU) besonders gut geeignet? → Für sehr viele gleichartige Rechnungen gleichzeitig
+- L19-27 · Technik & Computer · Was bedeutet „Plug and Play“ bei Geräten wie Maus oder USB-Stick? → Sie funktionieren nach dem Einstecken ohne aufwendige Einrichtung
+- L19-28 · Kunst, Literatur & Sprache · Welches Reimschema hat ein Kreuzreim? → abab
+- L19-29 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Effi Briest“? → Theodor Fontane
+- L19-30 · Kunst, Literatur & Sprache · Zu welcher der drei literarischen Großgattungen gehört der Roman? → Zur Epik
+
+## Level 20
+
+- L20-01 · Chemie · Warum leitet Salzwasser elektrischen Strom, sehr reines Wasser aber kaum? → Im Salzwasser bewegen sich gelöste Ionen als Ladungsträger
+- L20-02 · Chemie · Welches Element bildet das Grundgerüst aller organischen Verbindungen? → Kohlenstoff
+- L20-03 · Chemie · Was ist eine Emulsion wie Mayonnaise oder Milch? → Eine feine Verteilung von Tröpfchen einer Flüssigkeit in einer anderen
+- L20-04 · Physik · Warum schweben Astronauten in der Raumstation ISS? → Sie fallen zusammen mit der Station ständig um die Erde herum
+- L20-05 · Physik · Was gibt die Halbwertszeit eines radioaktiven Stoffes an? → Nach welcher Zeit die Hälfte der Atomkerne zerfallen ist
+- L20-06 · Physik · Warum färbt sich der Himmel bei Sonnenuntergang oft rot und orange? → Das Licht durchquert mehr Luft, und das blaue Licht wird vorher herausgestreut
+- L20-07 · Natur · Warum werfen Rothirsche jedes Jahr ihr Geweih ab? → Es wird jedes Jahr neu gebildet und nach der Brunft nicht mehr gebraucht
+- L20-08 · Natur · Warum bauen Biber Dämme? → Um das Wasser aufzustauen, damit der Eingang ihrer Burg unter Wasser liegt
+- L20-09 · Natur · Welches Landtier erreicht im Sprint die höchste Geschwindigkeit? → Der Gepard
+- L20-10 · Sport · Wie viele Punkte gibt es beim olympischen Bogenschießen für einen Treffer ins innerste Gold? → 10
+- L20-11 · Sport · Wie ist ein „Achter“ im Rudern besetzt? → Mit acht Ruderern und einer Person am Steuer
+- L20-12 · Sport · Was unterscheidet beim Skilanglauf die Skating- von der klassischen Technik? → Beim Skating stößt man sich wie beim Schlittschuhlaufen seitlich ab
+- L20-13 · Motoren & Fahrzeuge · Warum fahren Rennwagen im Trockenen mit profillosen Reifen, sogenannten Slicks? → Mehr Gummi berührt die Straße, das gibt mehr Haftung
+- L20-14 · Motoren & Fahrzeuge · Was bedeutet die Bezeichnung „E10“ an der Tankstelle? → Das Benzin enthält bis zu 10 Prozent Ethanol
+- L20-15 · Motoren & Fahrzeuge · Wie schafft eine Zahnradbahn sehr steile Strecken? → Ein Zahnrad greift in eine Zahnstange zwischen den Schienen
+- L20-16 · Musik · Was ist eine Bigband im Jazz? → Ein großes Ensemble mit Saxofonen, Trompeten, Posaunen und Rhythmusgruppe
+- L20-17 · Musik · Welcher Komponist schrieb den „Boléro“, in dem eine Melodie über einem gleichbleibenden Rhythmus immer lauter wird? → Maurice Ravel
+- L20-18 · Musik · Was ist ein Riff in der Rock- und Popmusik? → Eine kurze, oft wiederholte Tonfolge, meist auf der Gitarre
+- L20-19 · Geschichte & Politik · Wofür kämpften die Aufständischen im Deutschen Bauernkrieg 1524/25? → Gegen hohe Abgaben und Leibeigenschaft und für alte Rechte
+- L20-20 · Geschichte & Politik · Was waren die Montagsdemonstrationen in Leipzig im Herbst 1989? → Friedliche Massenproteste gegen die SED-Herrschaft in der DDR
+- L20-21 · Geschichte & Politik · Was wurde mit den Römischen Verträgen von 1957 gegründet? → Die Europäische Wirtschaftsgemeinschaft
+- L20-22 · Wirtschaft & Finanzen · Was beschreibt die Bonität einer Person oder Firma? → Wie zuverlässig sie Kredite voraussichtlich zurückzahlen kann
+- L20-23 · Wirtschaft & Finanzen · Was bedeutet es, wenn ein Land einen Exportüberschuss hat? → Es verkauft mehr Waren ins Ausland, als es von dort einkauft
+- L20-24 · Wirtschaft & Finanzen · Was regelt ein gesetzlicher Mindestlohn? → Die Untergrenze für den Stundenlohn von Beschäftigten
+- L20-25 · Filme & Serien · Was ist eine „Mockumentary“? → Ein fiktiver Film, der wie eine Dokumentation aufgemacht ist
+- L20-26 · Filme & Serien · Was kennzeichnet eine Anthologie-Serie? → Jede Staffel oder Folge erzählt eine eigene, abgeschlossene Geschichte
+- L20-27 · Technik & Computer · Was gibt die Angabe „mAh“ bei einem Akku oder einer Powerbank an? → Die Ladungsmenge, also grob die Kapazität
+- L20-28 · Technik & Computer · Was macht man, wenn man mit dem Handy einen „Hotspot“ einrichtet? → Man teilt die mobile Internetverbindung per WLAN mit anderen Geräten
+- L20-29 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Der Steppenwolf“? → Hermann Hesse
+- L20-30 · Kunst, Literatur & Sprache · Was ist ein Triptychon? → Ein dreiteiliges Bild, oft ein Altar mit zwei Seitenflügeln
+
+## Level 21
+
+- L21-01 · Chemie · Warum enthält Zahnpasta häufig Fluorid? → Es härtet den Zahnschmelz und macht ihn widerstandsfähiger gegen Säuren
+- L21-02 · Chemie · Welches Metall-Ion sitzt im Zentrum des Chlorophyll-Moleküls? → Magnesium
+- L21-03 · Physik · Wie funktioniert ein Elektromagnet? → Strom fließt durch eine Drahtspule und erzeugt ein Magnetfeld
+- L21-04 · Physik · Warum ist es auf hohen Bergen meist kälter als im Tal? → Aufsteigende Luft dehnt sich bei sinkendem Druck aus und kühlt dabei ab
+- L21-05 · Natur · Wie viele Zähne hat ein erwachsener Mensch mit Weisheitszähnen? → 32
+- L21-06 · Natur · Wie entsteht morgens Tau auf dem Gras? → Wasserdampf aus der Luft kondensiert an abgekühlten Oberflächen
+- L21-07 · Natur · Warum gilt der Kuckuck als Brutparasit? → Er legt seine Eier in fremde Nester und lässt andere Vögel brüten
+- L21-08 · Sport · Was ist beim Eiskunstlauf das Besondere am Axel? → Er wird vorwärts abgesprungen und hat eine halbe Drehung mehr
+- L21-09 · Sport · Wie viele Spielerinnen oder Spieler einer Mannschaft stehen beim Feldhockey auf dem Platz? → 11
+- L21-10 · Sport · Warum gilt im Snooker ein Break von 147 Punkten als Maximum? → Es ist das Höchste, wenn man alle Roten mit Schwarz und dann alle Farben locht
+- L21-11 · Motoren & Fahrzeuge · Woher bekommt ein Oberleitungsbus, kurz O-Bus, seine Energie? → Über Stangen auf dem Dach von zwei Drähten über der Straße
+- L21-12 · Motoren & Fahrzeuge · Was besagt die Faustregel „halber Tacho“ für den Abstand auf der Landstraße und Autobahn? → Der Abstand in Metern soll mindestens die Hälfte der gefahrenen km/h betragen
+- L21-13 · Motoren & Fahrzeuge · Wie bewegt sich ein Luftkissenboot, ein sogenanntes Hovercraft, fort? → Es schwebt auf einem Luftpolster und wird von Propellern angetrieben
+- L21-14 · Musik · Was bedeutet die Anweisung „da capo“ in den Noten? → Von vorn wiederholen
+- L21-15 · Musik · Welcher Komponist schrieb das musikalische Märchen „Peter und der Wolf“, in dem Instrumente Figuren darstellen? → Sergei Prokofjew
+- L21-16 · Musik · Aus welcher Region stammt der Flamenco? → Aus Andalusien in Südspanien
+- L21-17 · Geschichte & Politik · Wohin wollte Christoph Kolumbus 1492 eigentlich segeln, als er Amerika erreichte? → Nach Indien beziehungsweise Asien
+- L21-18 · Geschichte & Politik · Was war der Limes? → Eine befestigte Grenze des Römischen Reiches
+- L21-19 · Geschichte & Politik · Was geschah in der Nacht vom 9. auf den 10. November 1938 in Deutschland? → Nationalsozialisten zerstörten Synagogen und Geschäfte und misshandelten Juden
+- L21-20 · Wirtschaft & Finanzen · Was bedeutet Kurzarbeit? → Beschäftigte arbeiten vorübergehend weniger und erhalten einen Teil des Lohnausfalls vom Staat
+- L21-21 · Wirtschaft & Finanzen · Was ist ein Wertpapierdepot? → Ein Konto, auf dem Aktien und andere Wertpapiere verwahrt werden
+- L21-22 · Wirtschaft & Finanzen · Was versteht man bei einem Kredit unter Tilgung? → Die Rückzahlung der geliehenen Summe
+- L21-23 · Filme & Serien · Worum geht es in der Serie „Breaking Bad“? → Ein Chemielehrer wird zum Drogenhersteller
+- L21-24 · Filme & Serien · Was kennzeichnet Slapstick-Komik? → Übertriebene körperliche Komik wie Stürze und Zusammenstöße
+- L21-25 · Technik & Computer · Was bewirkt die Tastenkombination Strg + Z in den meisten Programmen? → Sie macht den letzten Schritt rückgängig
+- L21-26 · Technik & Computer · Was ist ein Emulator? → Ein Programm, das ein anderes Gerät nachbildet, etwa eine alte Spielkonsole
+- L21-27 · Technik & Computer · Was ist Firmware? → Fest im Gerät gespeicherte Software, die die Hardware steuert
+- L21-28 · Kunst, Literatur & Sprache · Was ist ein Limerick? → Ein humorvolles Gedicht aus fünf Zeilen mit dem Reimschema aabba
+- L21-29 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Die Blechtrommel“ um den kleinen Oskar Matzerath? → Günter Grass
+- L21-30 · Kunst, Literatur & Sprache · Was ist typisch für den Jugendstil um 1900? → Geschwungene, pflanzenartige Linien und Ornamente
+
+## Level 22
+
+- L22-01 · Chemie · Warum kann Aktivkohle Schadstoffe aus Wasser oder Luft filtern? → Ihre riesige innere Oberfläche bindet viele Stoffe an sich
+- L22-02 · Chemie · Was passiert, wenn man ein Gemisch aus Wasserstoff und Sauerstoff, sogenanntes Knallgas, entzündet? → Es reagiert explosionsartig zu Wasser
+- L22-03 · Chemie · Was macht Leitungswasser „hart“? → Ein hoher Gehalt an gelösten Calcium- und Magnesiumverbindungen
+- L22-04 · Physik · Was passiert bei einem elektrischen Kurzschluss? → Strom fließt fast ohne Widerstand an einem Gerät vorbei, die Stromstärke steigt stark
+- L22-05 · Physik · Wie erzeugt eine Solarzelle elektrischen Strom? → Licht setzt in einem Halbleiter wie Silizium Elektronen in Bewegung
+- L22-06 · Physik · Wovon hängt bei einem Pendel vor allem ab, wie lange eine Schwingung dauert? → Von der Länge des Pendels
+- L22-07 · Natur · Was ist das Besondere an Mangroven? → Es sind Bäume, die im salzigen Gezeitenbereich tropischer Küsten wachsen
+- L22-08 · Natur · Wie atmen Insekten? → Über ein Röhrensystem, das Tracheen genannt wird
+- L22-09 · Sport · Welche Schwimmtechnik wählen fast alle Sportler bei Freistil-Wettkämpfen? → Kraulschwimmen
+- L22-10 · Sport · Was bedeutet beim Tennis ein „Let“ beim Aufschlag? → Der Ball berührt die Netzkante und landet trotzdem im richtigen Feld
+- L22-11 · Motoren & Fahrzeuge · Wozu dient der Anlasser in einem Auto mit Verbrennungsmotor? → Er dreht den Motor beim Starten an, bis dieser selbst läuft
+- L22-12 · Motoren & Fahrzeuge · Welche Aufgabe hat die Knautschzone eines Autos? → Sie verformt sich bei einem Unfall und nimmt so Aufprallenergie auf
+- L22-13 · Motoren & Fahrzeuge · Was unterscheidet Winterreifen von Sommerreifen? → Eine weichere Gummimischung und ein Profil mit vielen feinen Lamellen
+- L22-14 · Musik · Was bedeutet „pizzicato“ bei Streichinstrumenten? → Die Saiten werden mit den Fingern gezupft
+- L22-15 · Musik · Welcher Komponist beschreibt in seinem Orchesterwerk „Die Moldau“ den Lauf eines Flusses? → Bedřich Smetana
+- L22-16 · Musik · Welche Stimmlage ist im klassischen Chor die tiefe Frauenstimme? → Der Alt
+- L22-17 · Geschichte & Politik · Warum löste der Start von Sputnik 1957 im Westen einen Schock aus? → Die Sowjetunion hatte als erste einen Satelliten ins All gebracht
+- L22-18 · Geschichte & Politik · Was vereinbarten Deutschland und die Sowjetunion im August 1939 im Hitler-Stalin-Pakt? → Gegenseitige Nichtangriffe und geheim eine Aufteilung Osteuropas
+- L22-19 · Geschichte & Politik · Wofür stand der Begriff „Perestroika“ unter Michail Gorbatschow? → Für den Umbau von Wirtschaft und Staat in der Sowjetunion
+- L22-20 · Wirtschaft & Finanzen · Was bedeutet „Abschreibung“ in der Buchhaltung eines Unternehmens? → Der Wertverlust von Anlagen wird über die Nutzungsjahre als Kosten verteilt
+- L22-21 · Wirtschaft & Finanzen · Was gibt ein Wechselkurs an? → Zu welchem Preis man eine Währung in eine andere tauschen kann
+- L22-22 · Wirtschaft & Finanzen · Was geschieht bei einer Fusion zweier Unternehmen? → Sie schließen sich zu einem gemeinsamen Unternehmen zusammen
+- L22-23 · Filme & Serien · Was ist bei einem Kinofilm vor allem die Aufgabe des Produzenten oder der Produzentin? → Finanzierung, Organisation und Gesamtverantwortung des Projekts
+- L22-24 · Filme & Serien · Was ist das Schuss-Gegenschuss-Verfahren? → Bei Gesprächen wird abwechselnd auf die Gesprächspartner geschnitten
+- L22-25 · Technik & Computer · Was besagt das sogenannte Mooresche Gesetz? → Die Zahl der Transistoren auf Chips verdoppelt sich etwa alle zwei Jahre
+- L22-26 · Technik & Computer · Wofür steht meist die Dateiendung „.jpg“? → Für ein komprimiertes Bild
+- L22-27 · Technik & Computer · Was bedeutet die Auflösung „1920 × 1080“ bei einem Bildschirm? → Er zeigt 1.920 Bildpunkte in der Breite und 1.080 in der Höhe
+- L22-28 · Kunst, Literatur & Sprache · Welcher Roman von Thomas Mann spielt in einem Sanatorium in Davos? → Der Zauberberg
+- L22-29 · Kunst, Literatur & Sprache · Was war „Die Brücke“, gegründet 1905 in Dresden? → Eine Künstlergruppe des Expressionismus
+- L22-30 · Kunst, Literatur & Sprache · Was ist ein Lehnwort wie „Fenster“, das vom lateinischen „fenestra“ stammt? → Ein Fremdwort, das sich in Aussprache und Schreibung völlig angepasst hat
+
+## Level 23
+
+- L23-01 · Chemie · Wie kann man mit Papierchromatografie die Farben eines schwarzen Filzstifts trennen? → Wasser steigt im Papier auf und trägt die Farbstoffe unterschiedlich weit mit
+- L23-02 · Chemie · Warum lässt sich Gold zu hauchdünnem Blattgold schlagen? → Es ist außergewöhnlich gut verformbar, ohne zu brechen
+- L23-03 · Chemie · Was bedeutete „Oxidation“ ursprünglich? → Die Reaktion eines Stoffes mit Sauerstoff
+- L23-04 · Physik · Was ist Infraschall? → Schall mit so tiefer Frequenz, dass Menschen ihn nicht mehr hören
+- L23-05 · Physik · Warum steigt ein Heißluftballon nach oben? → Die erhitzte Luft im Ballon ist leichter als die kältere Luft draußen
+- L23-06 · Physik · Was misst ein Barometer? → Den Luftdruck
+- L23-07 · Natur · Wozu nutzen Katzen ihre Schnurrhaare? → Als Tastsinn, etwa um Engstellen und Luftbewegungen zu spüren
+- L23-08 · Natur · Was versteht man unter Plankton? → Kleine Lebewesen, die im Wasser treiben, statt aktiv zu schwimmen
+- L23-09 · Natur · Welches Organ baut im Körper Gifte wie Alkohol hauptsächlich ab? → Die Leber
+- L23-10 · Sport · Aus welchem Land stammt die Kampfsportart Taekwondo? → Aus Korea
+- L23-11 · Sport · Wer trägt bei der Tour de France das weiße Trikot mit roten Punkten? → Der beste Bergfahrer
+- L23-12 · Sport · Wie erzielt man beim Rugby einen „Versuch“ (Try)? → Man legt den Ball im gegnerischen Malfeld auf den Boden
+- L23-13 · Motoren & Fahrzeuge · Was bauten Gottlieb Daimler und Wilhelm Maybach 1885 mit dem „Reitwagen“? → Ein frühes Motorrad mit Verbrennungsmotor
+- L23-14 · Motoren & Fahrzeuge · Was kennzeichnet einen Katamaran? → Zwei parallele Rümpfe, die miteinander verbunden sind
+- L23-15 · Musik · Welcher Komponist wird als „Walzerkönig“ bezeichnet und schrieb „An der schönen blauen Donau“? → Johann Strauss (Sohn)
+- L23-16 · Musik · Wie wird auf einem Xylophon ein Ton erzeugt? → Man schlägt mit Schlägeln auf Holzplatten
+- L23-17 · Geschichte & Politik · Warum zog König Heinrich IV. im Winter 1077 nach Canossa? → Um den Papst zu bitten, seinen Kirchenbann aufzuheben
+- L23-18 · Geschichte & Politik · Wer war die letzte Herrscherin des ptolemäischen Ägyptens, bevor es römische Provinz wurde? → Kleopatra VII.
+- L23-19 · Geschichte & Politik · Was verabschiedeten die Vereinten Nationen im Dezember 1948? → Die Allgemeine Erklärung der Menschenrechte
+- L23-20 · Wirtschaft & Finanzen · Was passiert bei einem „Bank Run“? → Viele Kunden heben gleichzeitig ihr Geld ab, weil sie einen Zusammenbruch fürchten
+- L23-21 · Wirtschaft & Finanzen · Was beschreibt der Begriff „Stagflation“? → Stagnierende Wirtschaft bei gleichzeitig hoher Inflation
+- L23-22 · Wirtschaft & Finanzen · Was gewährt ein Patent? → Für eine Erfindung das zeitlich begrenzte alleinige Recht, sie zu nutzen
+- L23-23 · Filme & Serien · Was bezeichnet man als „Italowestern“ oder „Spaghetti-Western“? → Western, die vor allem in den 1960er-Jahren von italienischen Regisseuren gedreht wurden
+- L23-24 · Filme & Serien · Was war die „Nouvelle Vague“? → Eine französische Filmbewegung um 1960 mit freiem, persönlichem Stil
+- L23-25 · Technik & Computer · Was ist ein „Deepfake“? → Ein mit KI manipuliertes Video oder Audio, das täuschend echt wirkt
+- L23-26 · Technik & Computer · Welche Aufgabe hat das Mainboard eines Computers? → Es verbindet Prozessor, Speicher und andere Bauteile miteinander
+- L23-27 · Technik & Computer · Was gibt die Bildwiederholrate eines Bildschirms in Hertz an, etwa 120 Hz? → Wie oft pro Sekunde das Bild neu aufgebaut wird
+- L23-28 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Krieg und Frieden“? → Leo Tolstoi
+- L23-29 · Kunst, Literatur & Sprache · Was ist typisch für die Architektur des Barock? → Prachtvolle, geschwungene Formen, viel Schmuck und Licht
+- L23-30 · Kunst, Literatur & Sprache · Was ist ein Euphemismus? → Eine beschönigende Umschreibung wie „entschlafen“ für „sterben“
+
+## Level 24
+
+- L24-01 · Chemie · Warum schützt eine Zinkschicht Stahl beim Verzinken vor Rost? → Zink ist unedler und wird an Stelle des Eisens angegriffen
+- L24-02 · Chemie · Warum waren klassische Glühbirnen oft mit einem Edelgas wie Argon gefüllt? → Damit der heiße Glühfaden nicht mit Sauerstoff verbrennt
+- L24-03 · Chemie · Was haben Zucker, Stärke und Cellulose chemisch gemeinsam? → Sie gehören alle zu den Kohlenhydraten
+- L24-04 · Physik · Wozu dient ein Transformator, etwa in einem Ladegerät? → Er wandelt eine Wechselspannung in eine höhere oder niedrigere um
+- L24-05 · Physik · Wie verändert sich die Bewegungsenergie eines Autos, wenn es doppelt so schnell fährt? → Sie wird viermal so groß
+- L24-06 · Physik · Warum blenden spiegelnde Wasserflächen mit einer polarisierenden Sonnenbrille weniger? → Die Brille filtert das Licht heraus, das bei der Spiegelung in einer Richtung schwingt
+- L24-07 · Natur · Warum häuten sich Schlangen regelmäßig? → Ihre äußere Hautschicht wächst nicht mit und wird ersetzt
+- L24-08 · Natur · Welche ist die größte heiße Wüste der Erde? → Die Sahara
+- L24-09 · Natur · Wie finden Brieftauben über weite Strecken nach Hause? → Sie orientieren sich unter anderem am Magnetfeld der Erde und am Sonnenstand
+- L24-10 · Sport · Wie gewinnt man einen Kampf im Sumo? → Der Gegner verlässt den Ring oder berührt den Boden mit mehr als den Fußsohlen
+- L24-11 · Sport · Aus wie vielen Löchern besteht eine reguläre Golfrunde? → 18
+- L24-12 · Sport · Woraus besteht ein Federball für Wettkämpfe im Badminton? → Aus einem Korkkopf mit 16 Gänsefedern
+- L24-13 · Motoren & Fahrzeuge · Was macht die Start-Stopp-Automatik eines Autos? → Sie schaltet den Motor im Stand ab und beim Anfahren wieder ein
+- L24-14 · Motoren & Fahrzeuge · Wie überwindet ein Schiff auf einem Kanal mit einer Schleuse einen Höhenunterschied? → Es fährt in eine Kammer, deren Wasserstand angehoben oder abgesenkt wird
+- L24-15 · Motoren & Fahrzeuge · Womit leitet ein Flugzeug vor allem eine Kurve ein? → Mit den Querrudern an den Tragflächen, die es zur Seite neigen
+- L24-16 · Musik · Was ist ein Shanty? → Ein Arbeitslied der Seeleute
+- L24-17 · Musik · Was bedeutet es, wenn eine Band ein Konzert „unplugged“ spielt? → Sie spielt mit akustischen statt elektrisch verstärkten Instrumenten
+- L24-18 · Musik · Was versteht man unter Kammermusik? → Musik für kleine Besetzungen, bei der jede Stimme einzeln besetzt ist
+- L24-19 · Geschichte & Politik · Welchen Grundsatz brachte der Augsburger Religionsfrieden von 1555? → Der Landesherr bestimmt die Konfession seiner Untertanen
+- L24-20 · Geschichte & Politik · Wofür steht Bundeskanzler Willy Brandt in den 1970er-Jahren vor allem? → Für eine Politik der Annäherung an die Staaten des Ostblocks
+- L24-21 · Wirtschaft & Finanzen · Was ist der Unterschied zwischen Gewährleistung und Garantie beim Kauf? → Gewährleistung ist gesetzlich vorgeschrieben, Garantie ist freiwillig
+- L24-22 · Wirtschaft & Finanzen · Was geschieht bei einem Aktiensplit im Verhältnis 1 zu 2? → Aus einer Aktie werden zwei, die je halb so viel kosten
+- L24-23 · Filme & Serien · Was ist ein „Biopic“? → Ein Spielfilm über das Leben einer realen Person
+- L24-24 · Filme & Serien · Was gibt die Angabe „16:9“ bei Filmen und Fernsehern an? → Das Verhältnis von Bildbreite zu Bildhöhe
+- L24-25 · Technik & Computer · Was ist „Augmented Reality“? → Digitale Inhalte werden in das Bild der echten Umgebung eingeblendet
+- L24-26 · Technik & Computer · Wonach ist die Programmiersprache Python benannt? → Nach der britischen Komikertruppe Monty Python
+- L24-27 · Technik & Computer · Wozu dient die SIM-Karte in einem Handy? → Sie weist das Gerät gegenüber dem Mobilfunknetz als Teilnehmer aus
+- L24-28 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Der Hobbit“? → J. R. R. Tolkien
+- L24-29 · Kunst, Literatur & Sprache · Was erreichten Maler der Renaissance mit der Zentralperspektive? → Räumliche Tiefe, weil Linien auf einen Fluchtpunkt zulaufen
+- L24-30 · Kunst, Literatur & Sprache · Was ist eine Glosse in der Zeitung? → Ein kurzer, meist ironischer oder witziger Meinungsbeitrag
+
+## Level 25
+
+- L25-01 · Chemie · Warum sprudelt Mineralwasser erst richtig, wenn man die Flasche öffnet? → Mit sinkendem Druck kann das Wasser weniger Gas gelöst halten
+- L25-02 · Chemie · Was sind Enzyme? → Eiweiße, die als Biokatalysatoren Reaktionen im Körper beschleunigen
+- L25-03 · Chemie · Warum bleibt in Pfannen mit PTFE-Beschichtung, bekannt als Teflon, kaum etwas haften? → Kaum ein Stoff kann sich an die sehr reaktionsträge Oberfläche binden
+- L25-04 · Physik · Was ist ein Schwarzes Loch? → Ein Bereich, dessen Schwerkraft so groß ist, dass selbst Licht nicht entkommt
+- L25-05 · Physik · Warum erscheint der Mond bei einer totalen Mondfinsternis oft rötlich? → Die Erdatmosphäre lenkt rotes Sonnenlicht in den Erdschatten
+- L25-06 · Physik · Warum knistert ein Wollpullover manchmal beim Ausziehen? → Durch Reibung laden sich die Stoffe elektrisch auf und entladen sich in kleinen Funken
+- L25-07 · Natur · Welche Rolle hat die Königin in einem Ameisenstaat? → Sie legt die Eier, aus denen alle anderen Ameisen schlüpfen
+- L25-08 · Natur · Wie hoch ist ungefähr der Wasseranteil im Körper eines erwachsenen Menschen? → Etwa 60 Prozent
+- L25-09 · Natur · Was steht in einer Nahrungskette am Anfang? → Pflanzen oder Algen, die mit Sonnenlicht Biomasse aufbauen
+- L25-10 · Sport · Was ist im Fußball eine „Viererkette“? → Eine Abwehrreihe aus vier Spielern, die gemeinsam verschieben
+- L25-11 · Sport · Was bedeutet im Tennis ein „Break“? → Man gewinnt ein Spiel, in dem der Gegner Aufschlag hat
+- L25-12 · Sport · Wie schwer ist die Kugel beim Kugelstoßen der Männer? → 7,26 Kilogramm
+- L25-13 · Motoren & Fahrzeuge · Was versteht man beim Bremsen unter „Fading“? → Die Bremswirkung lässt nach, weil die Bremsen überhitzen
+- L25-14 · Motoren & Fahrzeuge · Wie bewegt eine Dampflokomotive ihre Räder? → Dampf drückt Kolben hin und her, die über Stangen die Räder drehen
+- L25-15 · Motoren & Fahrzeuge · Warum sind Gleise in Kurven nach innen geneigt, also überhöht? → Damit die Fliehkraft ausgeglichen wird und der Zug ruhiger fährt
+- L25-16 · Musik · Welcher Komponist schrieb den Klavierzyklus „Bilder einer Ausstellung“? → Modest Mussorgski
+- L25-17 · Musik · Was ist ein Ostinato? → Eine kurze musikalische Figur, die ständig wiederholt wird
+- L25-18 · Musik · Was unterscheidet eine Operette meist von einer klassischen Oper? → Leichtere, heitere Handlung mit gesprochenen Dialogen
+- L25-19 · Geschichte & Politik · Was erklärten die 13 britischen Kolonien in Nordamerika am 4. Juli 1776? → Ihre Unabhängigkeit von Großbritannien
+- L25-20 · Geschichte & Politik · Was geschah im Juni 1989 auf dem Platz des Himmlischen Friedens in Peking? → Das Militär schlug Proteste für Demokratie gewaltsam nieder
+- L25-21 · Geschichte & Politik · Was regelte die „Goldene Bulle“ von 1356? → Die Wahl des römisch-deutschen Königs durch sieben Kurfürsten
+- L25-22 · Wirtschaft & Finanzen · Was bedeutet der progressive Einkommensteuertarif in Deutschland? → Mit steigendem Einkommen steigt auch der Steuersatz
+- L25-23 · Wirtschaft & Finanzen · Was versteht man unter Outsourcing? → Eine Firma lässt Aufgaben von externen Dienstleistern erledigen
+- L25-24 · Wirtschaft & Finanzen · Was ist ein Freibetrag im Steuerrecht? → Ein Betrag, bis zu dem bestimmte Einkünfte steuerfrei bleiben
+- L25-25 · Filme & Serien · Was ist ein „Sidekick“ in Filmen und Serien? → Ein Begleiter, der der Hauptfigur zur Seite steht
+- L25-26 · Filme & Serien · Was kennzeichnet einen Film im „Found Footage“-Stil? → Er gibt vor, aus gefundenen Amateuraufnahmen zu bestehen
+- L25-27 · Technik & Computer · Wofür steht das „G“ bei Mobilfunkstandards wie 4G und 5G? → Für „Generation“
+- L25-28 · Technik & Computer · Was ist ein „Bot“ im Internet? → Ein Programm, das automatisch Aufgaben erledigt, etwa Nachrichten beantwortet
+- L25-29 · Kunst, Literatur & Sprache · Wer schrieb das Kinderbuch „Emil und die Detektive“? → Erich Kästner
+- L25-30 · Kunst, Literatur & Sprache · Was ist Kalligrafie? → Die Kunst des schönen Schreibens
+
+## Level 26
+
+- L26-01 · Chemie · Warum steckt in vielen Akkus von Handys und Elektroautos ausgerechnet Lithium? → Es ist das leichteste Metall und gibt sehr bereitwillig Elektronen ab
+- L26-02 · Chemie · Welche Säure befindet sich in einer klassischen Autobatterie, dem Bleiakku? → Verdünnte Schwefelsäure
+- L26-03 · Physik · Wie schnell breitet sich Schall in Luft bei etwa 20 °C ungefähr aus? → Mit rund 343 Metern pro Sekunde
+- L26-04 · Physik · Was zeichnet einen Supraleiter aus? → Sehr kalt leitet er Strom ganz ohne Widerstand
+- L26-05 · Natur · Was besagt Charles Darwins Prinzip der natürlichen Selektion? → Lebewesen, die besser an ihre Umwelt angepasst sind, haben mehr Nachkommen
+- L26-06 · Natur · Warum bekommt man bei Kälte eine Gänsehaut? → Winzige Muskeln richten die Körperhaare auf, wie früher das Fell
+- L26-07 · Natur · Welches ist der größte Fisch der Welt? → Der Walhai
+- L26-08 · Sport · Was ist ein „Home Run“ im Baseball? → Ein Schlag, nach dem der Schlagmann alle Bases umrundet
+- L26-09 · Sport · Wer tritt beim Ryder Cup im Golf gegeneinander an? → Teams aus Europa und den USA
+- L26-10 · Sport · Worum geht es beim Parkour? → Hindernisse in der Umgebung möglichst flüssig und effizient zu überwinden
+- L26-11 · Motoren & Fahrzeuge · Wie erzeugt ein Strahltriebwerk eines Flugzeugs seinen Schub? → Es verbrennt Treibstoff in angesaugter Luft und stößt die Gase hinten aus
+- L26-12 · Motoren & Fahrzeuge · Was gibt bei einem Elektroauto die Angabe „77 kWh“ an? → Wie viel Energie der Akku speichern kann
+- L26-13 · Motoren & Fahrzeuge · Was ermöglicht der Freilauf an einem Fahrrad? → Man kann rollen, ohne mitzutreten, die Pedale stehen still
+- L26-14 · Musik · Was ist eine Kantate, wie sie Johann Sebastian Bach zu Hunderten schrieb? → Ein mehrteiliges Gesangswerk mit Instrumenten
+- L26-15 · Musik · Wozu dient ein Mischpult bei einem Konzert? → Es führt die Tonsignale zusammen und regelt sie
+- L26-16 · Musik · Wie wird die Stimmung von Dur und Moll oft beschrieben? → Dur eher hell und fröhlich, Moll eher dunkel
+- L26-17 · Geschichte & Politik · Was bezeichnet man als „Reconquista“? → Die Rückeroberung der Iberischen Halbinsel von muslimischen Herrschern
+- L26-18 · Geschichte & Politik · Wofür setzte sich Martin Luther King in den USA ein? → Für gleiche Bürgerrechte der Afroamerikaner, und zwar gewaltlos
+- L26-19 · Geschichte & Politik · Wie nennt man die erste parlamentarische Demokratie in Deutschland von 1919 bis 1933? → Weimarer Republik
+- L26-20 · Wirtschaft & Finanzen · Was versteht man unter „Greenwashing“? → Firmen geben sich umweltfreundlicher, als sie sind
+- L26-21 · Wirtschaft & Finanzen · Was ist eine Spekulationsblase an der Börse? → Preise steigen weit über den realen Wert, bis sie einbrechen
+- L26-22 · Wirtschaft & Finanzen · Was ist die Abgeltungsteuer in Deutschland? → Eine Steuer auf Kapitalerträge wie Zinsen und Dividenden
+- L26-23 · Filme & Serien · Wer gilt neben Walt Disney als Miterfinder der Figur Micky Maus? → Der Zeichner Ub Iwerks
+- L26-24 · Filme & Serien · Was ist eine Rückblende im Film? → Eine Szene, die frühere Ereignisse zeigt
+- L26-25 · Technik & Computer · Warum ist ein Glasfaseranschluss so schnell? → Daten werden als Lichtsignale mit hoher Bandbreite übertragen
+- L26-26 · Technik & Computer · Was ist RFID, wie es etwa in Skipässen oder Bibliotheksbüchern steckt? → Ein Funkchip, der ohne Sichtkontakt gelesen wird
+- L26-27 · Technik & Computer · Wozu dient ein Screenreader? → Er liest Bildschirminhalte vor, etwa für blinde Menschen
+- L26-28 · Kunst, Literatur & Sprache · Wer schrieb das unvollendete Drama „Woyzeck“? → Georg Büchner
+- L26-29 · Kunst, Literatur & Sprache · Was ist typisch für ein Aquarell? → Wasserlösliche, durchscheinende Farben auf Papier
+- L26-30 · Kunst, Literatur & Sprache · Was ist Ironie als Stilmittel? → Man sagt das Gegenteil von dem, was man meint
+
+## Level 27
+
+- L27-01 · Chemie · Wodurch entsteht Ruß, etwa an einer flackernden Kerze? → Durch unvollständige Verbrennung bei zu wenig Sauerstoff
+- L27-02 · Chemie · Warum ist Benzin so leicht entzündlich? → Es verdampft schon bei niedriger Temperatur
+- L27-03 · Chemie · Warum werden manche Waschlotionen als „pH-hautneutral 5,5“ beworben? → Die Hautoberfläche ist von Natur aus leicht sauer
+- L27-04 · Physik · Warum klingt die Stimme nach dem Einatmen von Helium so hoch? → Im Helium ist der Schall schneller, das verschiebt den Klang
+- L27-05 · Physik · Was ist das Besondere am Licht eines Lasers? → Es ist sehr gebündelt und hat praktisch nur eine Farbe
+- L27-06 · Physik · Warum hört man in einer großen Muschel ein „Meeresrauschen“? → Sie verstärkt Umgebungsgeräusche bestimmter Frequenzen
+- L27-07 · Natur · Warum fliegen Gänse oder Kraniche oft in V-Formation? → Sie nutzen den Aufwind ihrer Vordermänner und sparen Kraft
+- L27-08 · Natur · Was geschieht bei der Bestäubung einer Blüte? → Pollen gelangt auf die Narbe einer Blüte
+- L27-09 · Sport · Was ist beim Handball ein „Kempa-Trick“? → Ein Zuspiel in den Sprung, das der Mitspieler in der Luft fängt und verwertet
+- L27-10 · Sport · Was erlaubt im Schach die Regel „en passant“? → Einen Bauern zu schlagen, der gerade zwei Felder an einem vorbeigezogen ist
+- L27-11 · Motoren & Fahrzeuge · Wozu dient eine Kardanwelle, etwa bei einem Auto mit Heckantrieb? → Sie überträgt die Kraft vom Getriebe zur Hinterachse
+- L27-12 · Motoren & Fahrzeuge · Wie war ein Zeppelin aufgebaut? → Ein starres Gerüst mit Gaszellen darin
+- L27-13 · Motoren & Fahrzeuge · Wie gewinnt ein Segelflugzeug ohne Motor an Höhe? → Es kreist in aufsteigender warmer Luft, der Thermik
+- L27-14 · Musik · Welche Aufgabe hat der Konzertmeister in einem Sinfonieorchester? → Er führt als erster Geiger die ersten Violinen an
+- L27-15 · Musik · Was ist eine Coverversion? → Die Neuaufnahme eines Songs durch andere Musiker
+- L27-16 · Musik · Wie erzeugt eine Kirchenorgel ihre Töne? → Luft strömt durch Pfeifen unterschiedlicher Länge
+- L27-17 · Geschichte & Politik · Gegen wen kämpften die Verbündeten in der Völkerschlacht bei Leipzig 1813? → Gegen die Armee Napoleons
+- L27-18 · Geschichte & Politik · Was ermöglichte das Ermächtigungsgesetz vom März 1933? → Die Regierung Hitler durfte Gesetze ohne das Parlament erlassen
+- L27-19 · Geschichte & Politik · Welcher Staat wurde im Mai 1948 ausgerufen? → Israel
+- L27-20 · Wirtschaft & Finanzen · Was ist eine Holding? → Eine Gesellschaft, die vor allem Anteile an anderen Firmen hält
+- L27-21 · Wirtschaft & Finanzen · Wie berechnet sich der Börsenwert, also die Marktkapitalisierung, eines Unternehmens? → Aktienkurs mal Zahl der Aktien
+- L27-22 · Wirtschaft & Finanzen · Was bedeutet es, ein Unternehmen zu boykottieren? → Bewusst keine Geschäfte mit ihm zu machen
+- L27-23 · Filme & Serien · Was ist ein „Showrunner“ bei einer Fernsehserie? → Die Person mit der kreativen und organisatorischen Leitung
+- L27-24 · Filme & Serien · Was zeigt der sogenannte Vertigo-Effekt, bekannt aus Hitchcocks Film „Vertigo“? → Der Hintergrund scheint sich zu dehnen, während die Figur gleich groß bleibt
+- L27-25 · Technik & Computer · Wie viele Gigabyte ergibt ein Terabyte nach dem Dezimalsystem, wie es Festplattenhersteller angeben? → 1.000
+- L27-26 · Technik & Computer · Was ist ein Vorteil eines LAN-Kabels gegenüber WLAN? → Meist stabilere Verbindung mit weniger Störungen
+- L27-27 · Technik & Computer · Was bewirkt der Inkognito- oder private Modus eines Browsers? → Verlauf und Cookies werden nach dem Schließen nicht gespeichert
+- L27-28 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Der Fänger im Roggen“? → J. D. Salinger
+- L27-29 · Kunst, Literatur & Sprache · Was ist ein Pseudonym? → Ein Deckname, unter dem jemand veröffentlicht
+- L27-30 · Kunst, Literatur & Sprache · Wie entsteht eine Radierung? → Eine Zeichnung wird in eine Metallplatte geätzt und gedruckt
+
+## Level 28
+
+- L28-01 · Chemie · Welches chemische Symbol hat Platin? → Pt
+- L28-02 · Chemie · Was passiert in einer Wasserstoff-Brennstoffzelle? → Wasserstoff und Sauerstoff reagieren kontrolliert zu Wasser und liefern Strom
+- L28-03 · Chemie · Welche Stoffe waren die Hauptursache für das Ozonloch über der Antarktis? → FCKW, etwa aus Spraydosen und Kühlschränken
+- L28-04 · Physik · Wie groß ist die Fallbeschleunigung an der Erdoberfläche ungefähr? → 9,81 m/s²
+- L28-05 · Physik · Warum fühlt man sich in einem Aufzug beim Losfahren nach oben kurz schwerer? → Der Boden muss einen zusätzlich nach oben beschleunigen
+- L28-06 · Physik · Wie entstehen Kondensstreifen hinter Flugzeugen? → Wasserdampf aus den Abgasen gefriert in der kalten Luft zu Eiskristallen
+- L28-07 · Natur · Was ist die Ursache von Albinismus bei Tieren und Menschen? → Eine erbliche Störung bei der Bildung des Farbstoffs Melanin
+- L28-08 · Natur · Warum frieren Pinguine auf dem Eis nicht an den Füßen fest? → Ihre Füße werden nur so warm gehalten, dass sie gerade nicht erfrieren
+- L28-09 · Natur · Wie lange lebt eine Eintagsfliege als geflügeltes, erwachsenes Tier? → Je nach Art wenige Stunden bis einige Tage
+- L28-10 · Sport · Was ist im Fußball ein Fallrückzieher? → Ein Schuss rückwärts über den Kopf im Fallen
+- L28-11 · Sport · Wie liegen Sportler beim Skeleton auf dem Schlitten? → Bäuchlings, mit dem Kopf voran
+- L28-12 · Sport · Was bedeutet der Ruf „Fore!“ auf einem Golfplatz? → Eine Warnung, dass ein Ball auf Menschen zufliegen könnte
+- L28-13 · Motoren & Fahrzeuge · Wozu dient ein Dieselpartikelfilter? → Er fängt Rußteilchen aus dem Abgas auf
+- L28-14 · Motoren & Fahrzeuge · Was trägt vor allem dazu bei, dass ein fahrendes Fahrrad nicht umkippt? → Das Vorderrad lenkt in die Richtung, in die das Rad kippt
+- L28-15 · Musik · Was ist eine pentatonische Tonleiter? → Eine Tonleiter aus fünf Tönen pro Oktave
+- L28-16 · Musik · Wie erzeugt eine Mundharmonika ihre Töne? → Luft bringt kleine Metallzungen zum Schwingen
+- L28-17 · Geschichte & Politik · Wofür ist der preußische König Friedrich II., „der Große“, unter anderem bekannt? → Für Kriege um Schlesien und Reformen im Sinn der Aufklärung
+- L28-18 · Geschichte & Politik · Welche Bedeutung hatte die Schlacht bei Waterloo im Jahr 1815? → Sie besiegelte die endgültige Niederlage Napoleons
+- L28-19 · Geschichte & Politik · Welche Aufgabe hat das Bundesverfassungsgericht in Karlsruhe? → Es wacht darüber, dass das Grundgesetz eingehalten wird
+- L28-20 · Wirtschaft & Finanzen · Was versteht man unter Lohnnebenkosten? → Kosten des Arbeitgebers zusätzlich zum Bruttolohn
+- L28-21 · Wirtschaft & Finanzen · Was bezeichnet man im Handel als Dumping? → Waren unter Herstellungskosten anzubieten, um Konkurrenz zu verdrängen
+- L28-22 · Wirtschaft & Finanzen · Was bedeutet „2 % Skonto bei Zahlung innerhalb von 10 Tagen“ auf einer Rechnung? → Bei schneller Zahlung darf man 2 % abziehen
+- L28-23 · Filme & Serien · Woher hat die „Seifenoper“ ihren Namen? → Frühe Serien im US-Radio wurden von Waschmittelherstellern finanziert
+- L28-24 · Filme & Serien · Was bezeichnet man im Fernsehen als „Primetime“? → Die Sendezeit am Abend mit den meisten Zuschauern
+- L28-25 · Technik & Computer · Wozu dient ein HDMI-Kabel? → Es überträgt Bild und Ton digital an Fernseher oder Monitor
+- L28-26 · Technik & Computer · Was ist der Vorteil des Dateiformats PDF? → Ein Dokument sieht auf allen Geräten gleich aus
+- L28-27 · Technik & Computer · Was versteht man unter einem „Smart Home“? → Ein Zuhause mit vernetzten, fernsteuerbaren Geräten
+- L28-28 · Kunst, Literatur & Sprache · Wer schuf die Kinderbuchfigur Pippi Langstrumpf? → Astrid Lindgren
+- L28-29 · Kunst, Literatur & Sprache · Welcher Maler ist ein typischer Vertreter der deutschen Romantik? → Caspar David Friedrich
+- L28-30 · Kunst, Literatur & Sprache · Was ist eine Hyperbel als Stilmittel? → Eine starke Übertreibung
+
+## Level 29
+
+- L29-01 · Chemie · Was unterscheidet Stahl chemisch von reinem Eisen? → Er enthält etwas Kohlenstoff und oft weitere Zusätze
+- L29-02 · Chemie · Was passiert, wenn man ein Stückchen Natrium in Wasser wirft? → Es reagiert heftig und setzt Wasserstoff frei
+- L29-03 · Chemie · Was geschieht beim Vulkanisieren von Kautschuk zu Gummi? → Schwefel vernetzt die Molekülketten
+- L29-04 · Physik · Wie erzeugt ein Lautsprecher Schall? → Eine Spule im Magnetfeld bewegt eine Membran im Takt des Signals
+- L29-05 · Physik · Warum kann man im Toten Meer fast ohne Bewegung auf dem Wasser liegen? → Das sehr salzige Wasser hat eine hohe Dichte und viel Auftrieb
+- L29-06 · Physik · Was misst ein Geigerzähler? → Ionisierende Strahlung
+- L29-07 · Natur · Wie entstehen Fossilien meistens? → Reste von Lebewesen werden eingebettet und versteinern langsam
+- L29-08 · Natur · Warum gilt Blut der Gruppe 0 negativ als „Universalspende“ für rote Blutkörperchen? → Seinen roten Blutkörperchen fehlen die Merkmale A, B und Rhesus
+- L29-09 · Natur · Wodurch wird ein Tsunami meist ausgelöst? → Durch ein Seebeben, das den Meeresboden ruckartig verschiebt
+- L29-10 · Sport · Was ist im Fußball ein Doppelpass? → Man passt zu einem Mitspieler und bekommt den Ball direkt zurück
+- L29-11 · Sport · Wozu nutzen Schwimmer bei Freistil-Rennen die Rollwende? → Um am Beckenrand ohne Tempoverlust zu wenden
+- L29-12 · Sport · Was entscheidet ein Zielfoto, etwa bei einem knappen Sprint? → Wer zuerst mit dem Rumpf die Ziellinie erreicht hat
+- L29-13 · Motoren & Fahrzeuge · Was bedeutet es, wenn bei einem Schaltwagen der Leerlauf eingelegt ist? → Der Motor ist vom Antrieb der Räder getrennt
+- L29-14 · Motoren & Fahrzeuge · Welche Aufgabe hat eine Lotsin oder ein Lotse in der Schifffahrt? → Sie beraten Kapitäne in schwierigen Revieren
+- L29-15 · Motoren & Fahrzeuge · Welche Aufgabe hat die Kurbelwelle in einem Kolbenmotor? → Sie macht aus der Kolbenbewegung eine Drehung
+- L29-16 · Musik · Was ist ein Libretto? → Der Text einer Oper
+- L29-17 · Musik · Was ist ein Vibrato? → Ein leichtes, schnelles Schwanken der Tonhöhe
+- L29-18 · Musik · Wer komponierte die Serenade „Eine kleine Nachtmusik“? → Wolfgang Amadeus Mozart
+- L29-19 · Geschichte & Politik · Welche Schrift veröffentlichten Karl Marx und Friedrich Engels 1848? → Das Kommunistische Manifest
+- L29-20 · Geschichte & Politik · Was sollte die Nationalversammlung in der Frankfurter Paulskirche 1848/49 schaffen? → Einen deutschen Nationalstaat mit einer Verfassung
+- L29-21 · Wirtschaft & Finanzen · Was versteht man unter „Sharing Economy“? → Dinge werden geteilt statt besessen, etwa Autos oder Wohnungen
+- L29-22 · Wirtschaft & Finanzen · Was kennzeichnet eine Planwirtschaft, wie es sie in der DDR gab? → Der Staat legt fest, was produziert wird und zu welchem Preis
+- L29-23 · Filme & Serien · Was zeigt ein „Making-of“? → Wie ein Film hinter den Kulissen entstanden ist
+- L29-24 · Filme & Serien · Wie erfuhren Zuschauer im Stummfilm, was die Figuren sagten? → Durch eingeblendete Texttafeln, sogenannte Zwischentitel
+- L29-25 · Technik & Computer · Was ist ein DDoS-Angriff? → Viele Rechner überlasten einen Server mit Anfragen
+- L29-26 · Technik & Computer · Warum heißt die deutsche Tastaturbelegung „QWERTZ“? → Nach den ersten Buchstaben der oberen Buchstabenreihe
+- L29-27 · Technik & Computer · Wozu dient eine Datenbank? → Große Datenmengen geordnet speichern und schnell abfragen
+- L29-28 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Der Name der Rose“, einen Kriminalfall in einem mittelalterlichen Kloster? → Umberto Eco
+- L29-29 · Kunst, Literatur & Sprache · Was war der Minnesang im Mittelalter? → Höfische Liebeslyrik
+- L29-30 · Kunst, Literatur & Sprache · Was ist ein Relief in der Bildhauerei? → Eine Darstellung, die sich aus einer Fläche heraushebt
+
+## Level 30
+
+- L30-01 · Chemie · Warum sind viele Konservendosen aus Weißblech innen mit Zinn überzogen? → Zinn schützt das Eisen vor Rost
+- L30-02 · Chemie · Woraus ist Erdöl über Jahrmillionen entstanden? → Vor allem aus abgestorbenem Plankton am Meeresgrund
+- L30-03 · Chemie · Aus welchen drei Bestandteilen besteht klassisches Schwarzpulver? → Salpeter, Schwefel und Holzkohle
+- L30-04 · Physik · Wie funktioniert der natürliche Treibhauseffekt der Erde? → Gase in der Luft halten Wärmestrahlung zurück
+- L30-05 · Physik · Warum wird auf einem Induktionsherd nur der Topf heiß, nicht aber die Glasfläche selbst? → Ein Magnetfeld erzeugt Wirbelströme direkt im Topfboden
+- L30-06 · Physik · Warum sieht man tagsüber keine Sterne, obwohl sie da sind? → Der helle Taghimmel überstrahlt sie
+- L30-07 · Natur · Warum helfen Antibiotika nicht gegen eine Grippe? → Grippe wird von Viren verursacht
+- L30-08 · Natur · Was ist der Golfstrom? → Eine warme Meeresströmung im Atlantik
+- L30-09 · Natur · Was ist die Taiga? → Der riesige Nadelwaldgürtel im hohen Norden
+- L30-10 · Sport · Was ist die Besonderheit beim griechisch-römischen Ringen? → Griffe sind nur oberhalb der Hüfte erlaubt
+- L30-11 · Sport · Was ist beim Golf ein „Hole-in-One“? → Der Ball landet mit dem ersten Schlag im Loch
+- L30-12 · Sport · Was bedeutet im Fußball eine Gelb-Rote Karte? → Die zweite Gelbe im Spiel führt zum Platzverweis
+- L30-13 · Motoren & Fahrzeuge · Was passiert bei einem Auto mit Automatikgetriebe beim „Kickdown“? → Es schaltet zurück, um kräftiger zu beschleunigen
+- L30-14 · Motoren & Fahrzeuge · Was beschreibt das Drehmoment eines Motors? → Mit wie viel Kraft er die Kurbelwelle dreht
+- L30-15 · Motoren & Fahrzeuge · Warum werden Flugzeuge im Winter vor dem Start enteist? → Eis auf den Tragflächen verschlechtert den Auftrieb gefährlich
+- L30-16 · Musik · Was ist ein Countertenor? → Ein Mann, der in Altlage singt
+- L30-17 · Musik · Wer komponierte „Carmina Burana“ mit dem berühmten Chor „O Fortuna“? → Carl Orff
+- L30-18 · Musik · Was bedeutet eine Fermate über einer Note? → Die Note wird länger als notiert gehalten
+- L30-19 · Geschichte & Politik · Wofür steht Maximilien de Robespierre in der Französischen Revolution? → Für die Schreckensherrschaft mit vielen Hinrichtungen
+- L30-20 · Geschichte & Politik · Was ermöglicht das Schengener Abkommen? → Reisen ohne Grenzkontrollen
+- L30-21 · Geschichte & Politik · Welches Ereignis gilt als Auslöser des Dreißigjährigen Krieges 1618? → Der Prager Fenstersturz
+- L30-22 · Wirtschaft & Finanzen · Was versteht man in Deutschland meist unter dem „Mittelstand“? → Kleine und mittlere, oft familiengeführte Unternehmen
+- L30-23 · Wirtschaft & Finanzen · Wie funktioniert ein Bausparvertrag im Grundsatz? → Erst spart man an, dann bekommt man ein zinsgünstiges Darlehen
+- L30-24 · Wirtschaft & Finanzen · Was bewirkt die Buchpreisbindung in Deutschland? → Neue Bücher kosten überall gleich viel
+- L30-25 · Filme & Serien · Worum geht es in einem „Heist-Movie“? → Um die Planung und Ausführung eines großen Raubs
+- L30-26 · Filme & Serien · Was zeigt eine „Totale“ als Einstellungsgröße im Film? → Einen weiten Überblick über den ganzen Schauplatz
+- L30-27 · Technik & Computer · Was ist das Grundprinzip einer Blockchain? → Verkettete, gesicherte Datenblöcke liegen auf vielen Rechnern
+- L30-28 · Technik & Computer · Was ist der Unterschied zwischen Upload und Download? → Upload sendet Daten ins Netz, Download empfängt sie
+- L30-29 · Kunst, Literatur & Sprache · Wer schrieb die Komödie „Die Physiker“, die in einem Irrenhaus spielt? → Friedrich Dürrenmatt
+- L30-30 · Kunst, Literatur & Sprache · Was ist typisch für den Stil des Art déco in den 1920er-Jahren? → Elegante geometrische Formen und edle Materialien
+
+## Level 31
+
+- L31-01 · Chemie · Welches Element hat das chemische Symbol Ag? → Silber
+- L31-02 · Chemie · Wodurch entsteht vor allem saurer Regen? → Durch Schwefel- und Stickoxide aus Abgasen
+- L31-03 · Physik · Warum schimmert eine Seifenblase in bunten Farben? → Licht wird an beiden Seiten der Haut reflektiert und überlagert sich
+- L31-04 · Physik · Wie entsteht ein Ultraschallbild in der Medizin? → Schallechos aus dem Körper werden ausgewertet
+- L31-05 · Natur · Warum leuchten die Augen von Katzen im Scheinwerferlicht? → Eine reflektierende Schicht hinter der Netzhaut wirft das Licht zurück
+- L31-06 · Natur · Wie entsteht ein Gletscher? → Schnee sammelt sich über Jahre und wird zu Eis gepresst
+- L31-07 · Natur · Was bewirkt das Hormon Adrenalin im Körper? → Es versetzt den Körper in Alarmbereitschaft
+- L31-08 · Sport · An welchen vier Geräten turnen Frauen im olympischen Mehrkampf? → Sprung, Stufenbarren, Schwebebalken und Boden
+- L31-09 · Sport · Was ist beim Cricket das „Wicket“? → Drei Stäbe mit Querhölzern als Ziel des Werfers
+- L31-10 · Sport · Was ist beim Eiskunstlauf die Kür? → Der längere Wettkampfteil mit frei gestaltetem Programm
+- L31-11 · Motoren & Fahrzeuge · Was bedeutet „rechts vor links“ im Straßenverkehr? → Ohne Schilder hat Vorfahrt, wer von rechts kommt
+- L31-12 · Motoren & Fahrzeuge · Was ist eine Wallbox? → Eine Ladestation für Elektroautos an der Wand
+- L31-13 · Motoren & Fahrzeuge · Was ist der „tote Winkel“ beim Autofahren? → Ein Bereich neben dem Auto, den man in den Spiegeln nicht sieht
+- L31-14 · Musik · Was kennzeichnet die Zwölftonmusik von Arnold Schönberg? → Alle zwölf Halbtöne stehen gleichberechtigt in einer Reihe
+- L31-15 · Musik · Wofür ist das Londoner „West End“ musikalisch bekannt? → Für seine vielen Musical- und Theaterbühnen
+- L31-16 · Musik · Für welche Instrumente wird meist der Bassschlüssel, auch F-Schlüssel genannt, verwendet? → Für tiefe Instrumente wie Cello oder Fagott
+- L31-17 · Geschichte & Politik · Was geschah im Jahr 395 mit dem Römischen Reich? → Es wurde endgültig in ein West- und ein Ostreich geteilt
+- L31-18 · Geschichte & Politik · Wie nutzten die Nationalsozialisten die Olympischen Spiele 1936 in Berlin? → Als Propaganda, um friedlich und weltoffen zu wirken
+- L31-19 · Geschichte & Politik · Was geschah am 17. Juni 1953 in der DDR? → Ein Volksaufstand, den sowjetische Panzer niederschlugen
+- L31-20 · Wirtschaft & Finanzen · Was unterscheidet eine Debitkarte von einer klassischen Kreditkarte? → Bei der Debitkarte wird das Konto sofort belastet
+- L31-21 · Wirtschaft & Finanzen · Welche Aufgabe hat die BaFin in Deutschland? → Sie beaufsichtigt Banken und Versicherungen
+- L31-22 · Wirtschaft & Finanzen · Was beschreibt eine Lieferkette? → Alle Stufen vom Rohstoff bis zum Kunden
+- L31-23 · Filme & Serien · Was ist ein Episodenfilm? → Ein Film aus mehreren eigenständigen Geschichten
+- L31-24 · Filme & Serien · Was bezeichnet man bei Filmen als „Sequel“? → Eine Fortsetzung, die nach dem ersten Teil spielt
+- L31-25 · Technik & Computer · Wozu dient ein WLAN-Repeater? → Er vergrößert die Reichweite des Funknetzes
+- L31-26 · Technik & Computer · Was bewirkt es, wenn man Empfänger einer E-Mail ins Feld „BCC“ setzt? → Die anderen Empfänger sehen diese Adressen nicht
+- L31-27 · Technik & Computer · Warum sollte man Software-Updates zügig installieren? → Sie schließen oft bekannt gewordene Sicherheitslücken
+- L31-28 · Kunst, Literatur & Sprache · Was kennzeichnet die literarische Epoche des „Sturm und Drang“? → Gefühl, Genie und Freiheit statt strenger Regeln
+- L31-29 · Kunst, Literatur & Sprache · Wer schrieb den Roman „Der Vorleser“? → Bernhard Schlink
+- L31-30 · Kunst, Literatur & Sprache · Was sind Serifen bei einer Schrift? → Kleine Querstriche an den Enden der Buchstaben
+
+## Level 32
+
+- L32-01 · Chemie · Warum verdirbt reiner Honig praktisch nie? → Er enthält sehr wenig freies Wasser und viel Zucker
+- L32-02 · Chemie · Was kennzeichnet einen Kristall wie Quarz oder Salz? → Seine Teilchen sind regelmäßig angeordnet
+- L32-03 · Chemie · Was ist „Carbon“ bei Fahrrädern oder Rennwagen eigentlich? → Ein Kunststoff, der mit Kohlenstofffasern verstärkt ist
+- L32-04 · Physik · Was ist eine Sternschnuppe? → Ein kleines Teilchen aus dem All, das in der Luft verglüht
+- L32-05 · Physik · Warum klingt die eigene Stimme auf einer Aufnahme ungewohnt? → Man hört sich sonst auch über die Schädelknochen
+- L32-06 · Physik · Warum kann es kein Perpetuum mobile geben, das ewig ohne Energiezufuhr Arbeit leistet? → Energie kann nicht aus dem Nichts entstehen
+- L32-07 · Natur · Wie viele Knochen hat ein erwachsener Mensch ungefähr? → Etwa 206
+- L32-08 · Natur · Wie unterscheiden sich neugeborene Feldhasen von neugeborenen Wildkaninchen? → Junge Hasen kommen behaart und sehend zur Welt
+- L32-09 · Sport · Worum geht es beim Orientierungslauf? → Mit Karte und Kompass Posten im Gelände finden
+- L32-10 · Sport · Was ist ein „Alley-oop“ im Basketball? → Ein hoher Pass, den ein Mitspieler im Sprung direkt in den Korb lenkt
+- L32-11 · Motoren & Fahrzeuge · Wozu dient ein Fahrtenschreiber in Lastwagen und Bussen? → Er zeichnet Lenk- und Ruhezeiten auf
+- L32-12 · Motoren & Fahrzeuge · Wozu hat ein Segelboot einen Kiel? → Er verhindert Abdrift und Kentern
+- L32-13 · Motoren & Fahrzeuge · Welche Aufgabe hat das Thermostat im Kühlsystem eines Verbrennungsmotors? → Es öffnet den Weg zum Kühler erst, wenn der Motor warm ist
+- L32-14 · Musik · Was ist ein Choral? → Ein Kirchenlied der Gemeinde
+- L32-15 · Musik · Was ist eine Sonate, etwa Beethovens „Mondscheinsonate“? → Ein mehrsätziges Instrumentalstück für ein oder zwei Instrumente
+- L32-16 · Musik · Was gibt die Angabe „BPM“ bei einem Musikstück an? → Das Tempo in Schlägen pro Minute
+- L32-17 · Geschichte & Politik · Wer war der erste römische Kaiser? → Augustus
+- L32-18 · Geschichte & Politik · Was war die „Weiße Rose“? → Eine Widerstandsgruppe von Münchner Studierenden gegen das NS-Regime
+- L32-19 · Geschichte & Politik · Was gelang der Expedition, die Ferdinand Magellan 1519 begann? → Die erste Umsegelung der Erde
+- L32-20 · Wirtschaft & Finanzen · Was bedeutet es, für jemanden eine Bürgschaft zu übernehmen? → Man haftet für dessen Schulden, falls er nicht zahlt
+- L32-21 · Wirtschaft & Finanzen · Was ist der Grundgedanke der Sozialen Marktwirtschaft? → Freier Wettbewerb, verbunden mit sozialem Ausgleich durch den Staat
+- L32-22 · Wirtschaft & Finanzen · Was beschreibt der Begriff „Wertschöpfung“? → Den Mehrwert, der bei der Produktion zusätzlich entsteht
+- L32-23 · Filme & Serien · Was meint der Begriff „Mise-en-scène“ beim Film? → Die Gestaltung von allem, was im Bild zu sehen ist
+- L32-24 · Filme & Serien · Was ist ein Remake? → Die Neuverfilmung eines bereits verfilmten Stoffs
+- L32-25 · Technik & Computer · Was leistet eine Texterkennung (OCR)? → Sie macht aus einem Bild von Text bearbeitbaren Text
+- L32-26 · Technik & Computer · Was versteht man unter Spam? → Massenhaft verschickte, unerwünschte Nachrichten
+- L32-27 · Technik & Computer · Was ist ein Hyperlink? → Ein Verweis, der per Klick zu einer anderen Stelle führt
+- L32-28 · Kunst, Literatur & Sprache · Wer schrieb den satirischen Roman „Der Untertan“ über den obrigkeitshörigen Diederich Heßling? → Heinrich Mann
+- L32-29 · Kunst, Literatur & Sprache · Was ist eine Collage? → Ein Bild aus aufgeklebten Materialien wie Papierstücken
+- L32-30 · Kunst, Literatur & Sprache · Was ist ein Dialekt? → Eine regionale Form einer Sprache
+
+## Level 33
+
+- L33-01 · Chemie · Welches Gas riecht nach faulen Eiern? → Schwefelwasserstoff
+- L33-02 · Chemie · Aus welchen Metallen besteht die Legierung Messing? → Kupfer und Zink
+- L33-03 · Chemie · Warum härtet Kalkmörtel zwischen Mauersteinen mit der Zeit aus? → Er nimmt Kohlenstoffdioxid aus der Luft auf
+- L33-04 · Physik · Warum ist man bei einem Gewitter in einem Auto mit Metallkarosserie relativ sicher? → Der Strom fließt über die Metallhülle außen herum
+- L33-05 · Physik · Warum sieht man unter Wasser ohne Taucherbrille unscharf? → Die Hornhaut bricht das Licht im Wasser kaum noch
+- L33-06 · Physik · Was gibt die Einheit Watt an? → Eine Leistung, also Energie pro Zeit
+- L33-07 · Natur · Was können Kolibris als einzige Vögel? → Ausdauernd schweben und rückwärts fliegen
+- L33-08 · Natur · Was ist ein Atoll? → Ein ringförmiges Korallenriff mit Lagune
+- L33-09 · Natur · Was passiert bei einer Allergie? → Das Immunsystem reagiert übertrieben auf eigentlich harmlose Stoffe
+- L33-10 · Sport · Was bedeutet die „Pole-Position“ in der Formel 1? → Der vorderste Startplatz
+- L33-11 · Sport · Wie viele Spieler einer Mannschaft sind beim Wasserball gleichzeitig im Becken? → 7, einschließlich Torwart
+- L33-12 · Sport · Was bedeutet „Love“ in der Zählweise des Tennis? → Null Punkte
+- L33-13 · Motoren & Fahrzeuge · Was bedeutet in Deutschland ein „H“ am Ende des Kennzeichens? → Das Fahrzeug ist ein anerkannter Oldtimer
+- L33-14 · Motoren & Fahrzeuge · Was ist der Shinkansen? → Ein japanisches Hochgeschwindigkeitsbahnnetz
+- L33-15 · Musik · Was ist beim Jodeln typisch? → Schneller Wechsel zwischen Brust- und Kopfstimme
+- L33-16 · Musik · Wofür ist Hildegard von Bingen neben ihren Schriften bis heute bekannt? → Als Komponistin geistlicher Musik im Mittelalter
+- L33-17 · Geschichte & Politik · Was bewirkte die Novemberrevolution von 1918 in Deutschland? → Das Ende der Monarchie
+- L33-18 · Geschichte & Politik · Wofür wird Jeanne d’Arc in Frankreich verehrt? → Sie führte Truppen im Hundertjährigen Krieg
+- L33-19 · Geschichte & Politik · Was verhandelten europäische Mächte auf der Berliner Konferenz 1884/85? → Regeln für die Aufteilung Afrikas in Kolonien
+- L33-20 · Wirtschaft & Finanzen · Was legen die Maastricht-Kriterien für Länder fest, die den Euro einführen wollen? → Grenzen für Staatsschulden, Haushaltsdefizit und Inflation
+- L33-21 · Wirtschaft & Finanzen · Was ist ein Handelsembargo? → Ein Verbot, mit einem Land Handel zu treiben
+- L33-22 · Wirtschaft & Finanzen · Wer entscheidet in einer Aktiengesellschaft auf der Hauptversammlung? → Die Aktionäre
+- L33-23 · Filme & Serien · Was kennzeichnet ein Roadmovie? → Die Handlung folgt Figuren auf einer Reise
+- L33-24 · Filme & Serien · Was ist eine Post-Credit-Szene? → Eine kurze Szene nach dem Abspann
+- L33-25 · Technik & Computer · Was passiert meist mit einer Datei, die man am Computer in den Papierkorb verschiebt? → Sie bleibt vorerst erhalten und lässt sich wiederherstellen
+- L33-26 · Technik & Computer · Was meint der Begriff „Internet der Dinge“? → Alltagsgegenstände sind vernetzt und tauschen Daten aus
+- L33-27 · Technik & Computer · Was bedeutet es, wenn eine Webseite „responsive“ gestaltet ist? → Sie passt sich an verschiedene Bildschirmgrößen an
+- L33-28 · Kunst, Literatur & Sprache · Was erzählt ein Bildungsroman? → Die Entwicklung eines jungen Menschen zur reifen Persönlichkeit
+- L33-29 · Kunst, Literatur & Sprache · Was ist eine „Graphic Novel“? → Ein Comic in Romanlänge
+- L33-30 · Kunst, Literatur & Sprache · Was feierte der Futurismus, eine Kunstbewegung ab 1909 in Italien? → Geschwindigkeit, Technik und Großstadt
+
+## Level 34
+
+- L34-01 · Chemie · Warum glänzt Goldschmuck oft noch, nachdem er Jahrhunderte im Boden lag? → Gold reagiert kaum mit Sauerstoff und Wasser
+- L34-02 · Chemie · Welchen gefährlichen Sprengstoff machte Alfred Nobel mit der Erfindung des Dynamits sicherer handhabbar? → Nitroglycerin
+- L34-03 · Chemie · Welches Metall hat mit über 3.400 °C den höchsten Schmelzpunkt aller Metalle? → Wolfram
+- L34-04 · Physik · Warum wird eine Fahrradpumpe beim kräftigen Aufpumpen am unteren Ende warm? → Zusammengedrückte Luft erwärmt sich
+- L34-05 · Physik · Was misst ein Hygrometer? → Die Luftfeuchtigkeit
+- L34-06 · Physik · Warum fliegt ein angeschnittener Fußball in einer Kurve? → Die Drehung lenkt die umströmende Luft zur Seite ab
+- L34-07 · Natur · Wofür sind die winzigen Bärtierchen bekannt? → Ausgetrocknet überstehen sie extreme Kälte, Hitze und Strahlung
+- L34-08 · Natur · Warum schwimmen viele Lachse im Herbst weite Strecken flussaufwärts? → Um dort zu laichen, wo sie selbst geschlüpft sind
+- L34-09 · Natur · Warum bewegen sich Faultiere so langsam? → Ihre Blätternahrung liefert wenig Energie
+- L34-10 · Sport · Wie unterscheidet sich im Kanusport ein Kajak von einem Kanadier? → Im Kajak sitzt man mit Doppelpaddel
+- L34-11 · Sport · Welche Abfolge gilt beim Dreisprung? → Landung auf dem Sprungbein, dann auf dem anderen, dann in der Grube
+- L34-12 · Sport · Was besagt im Basketball die 24-Sekunden-Regel? → Ein Team muss in 24 Sekunden einen Wurf abgeben
+- L34-13 · Motoren & Fahrzeuge · Wozu diente der Tender, der hinter vielen Dampflokomotiven angehängt war? → Er führte Kohle und Wasser mit
+- L34-14 · Motoren & Fahrzeuge · Was ist ein Retarder bei Lastwagen und Reisebussen? → Eine verschleißfreie Dauerbremse
+- L34-15 · Motoren & Fahrzeuge · Wozu dient die Sicherheitsfahrschaltung, die Lokführer regelmäßig bestätigen müssen? → Sie bremst den Zug, wenn der Lokführer nicht reagiert
+- L34-16 · Musik · Was ist typisch für den Klang eines Dudelsacks? → Ein durchgehender Halteton unter der Melodie
+- L34-17 · Musik · Wie werden die Saiten eines Cembalos zum Klingen gebracht? → Sie werden angerissen
+- L34-18 · Musik · Was ist ein Medley? → Mehrere Lieder ohne Pause zu einem Stück verbunden
+- L34-19 · Geschichte & Politik · Welche Folge hatte die große Pestepidemie, die ab 1347 Europa erreichte? → Etwa ein Drittel der Bevölkerung starb
+- L34-20 · Geschichte & Politik · Was wurde in den Nürnberger Prozessen ab 1945 verhandelt? → Verbrechen führender Vertreter des NS-Regimes
+- L34-21 · Wirtschaft & Finanzen · Was ist Risikokapital, auch Venture Capital genannt? → Geld für junge Firmen gegen Anteile
+- L34-22 · Wirtschaft & Finanzen · Was versteht man unter Geldwäsche? → Illegales Geld wird als scheinbar legales Vermögen getarnt
+- L34-23 · Filme & Serien · Woher hat der Kinotrailer vermutlich seinen Namen? → Er lief früher nach dem Hauptfilm
+- L34-24 · Filme & Serien · Was macht ein Stuntdouble? → Ersetzt Schauspieler in gefährlichen Szenen
+- L34-25 · Technik & Computer · Was empfiehlt die sogenannte 3-2-1-Regel für Datensicherungen? → Drei Kopien, zwei Speicherarten, eine Kopie an einem anderen Ort
+- L34-26 · Technik & Computer · Was bewirkt der Flugmodus am Smartphone? → Er schaltet die Funkverbindungen ab
+- L34-27 · Technik & Computer · Wozu dient ein Passwort-Manager? → Er speichert viele starke Passwörter verschlüsselt
+- L34-28 · Kunst, Literatur & Sprache · Was kennzeichnet eine Ballade wie Goethes „Erlkönig“? → Ein Gedicht erzählt eine spannende Handlung
+- L34-29 · Kunst, Literatur & Sprache · Woraus besteht ein Mosaik? → Aus vielen kleinen Steinen oder Glasstücken
+- L34-30 · Kunst, Literatur & Sprache · Was ist typisch für Bilder des Kubismus, etwa von Picasso und Braque? → Dinge werden zerlegt und von mehreren Seiten zugleich gezeigt
